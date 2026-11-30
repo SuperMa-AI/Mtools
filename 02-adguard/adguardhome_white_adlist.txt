@@ -103,7 +103,10 @@
 !  想收紧：删掉对应那条，再把上面的细分域名补回来
 ! ##############################################################################
 
-@@||weixin.qq.com^$important
+! weixin.qq.com 去掉整域放行，改为只放行 IPv4（2026-11-30）
+! 这样 AAAA 不再被这里放行，让 ai_v4list 的 ||weixin.qq.com^$dnstype=AAAA,important 生效。
+! 同时保住 dns./aedns.weixin.qq.com 等 HTTPDNS 的 IPv4 不被上游误拦（微信转圈元凶）。
+@@||weixin.qq.com^$dnstype=A,important
 @@||wxs.qq.com^$important
 @@||wechat.com^$important
 @@||wechatpay.com^$important
