@@ -107,7 +107,7 @@
 ! 原因：微信核心域名有联通 2408: 段 IPv6，晚高峰 IPv6 出口拥堵时微信优先连 IPv6，
 !       连不上再回落 IPv4，等待过程表现为「连接中/收件中」长时间转圈。
 ! 原理：@@ 整域放行会连 AAAA 一起放行，故先撤掉整域放行，改为「只放行 A 记录」+「拦截 AAAA」两条配合。
-! 若微信反而连不上（极少数纯 IPv6 环境），删掉下面两条、恢复 @@||weixin.qq.com^$important 即可。
+! 若微信反而连不上（极少数纯 IPv6 环境），删掉下面两条、恢复原来那条整域放行规则即可。
 @@||weixin.qq.com^$dnstype=A,important
 ||weixin.qq.com^$dnstype=AAAA,important
 @@||wxs.qq.com^$important
