@@ -1,8 +1,28 @@
 音源：
-SixYin：https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/sixyin/latest.js
-Huibq：https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/huibq/latest.js
-Flower：https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/flower/latest.js
-LX：https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/lx/latest.js
-ikun：https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/ikun/latest.js
-Grass：https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/grass/latest.js
-JuheApi：https://gh-proxy.org/raw.githubusercontent.com/pdone/lx-music-source/main/juhe/latest.js
+
+# 洛雪音乐音源 · 同步自 https://github.com/pdone/lx-music-source
+# 更新：2026-11-30　共 19 个音源（按原仓库字母序）
+# 链接已套 gh-proxy.org 加速；若打不开，把开头的 gh-proxy.org 换成：
+#   gh.llkk.cc / github.moeyy.xyz / ghproxy.cn / gh.api.99988866.xyz / ghp.ci / ghproxy.net
+# 音源可用性每日检测：https://github.com/pdone/lx-music-source/blob/health-status/status.svg
+# 格式：音源名：订阅地址（整条复制进洛雪「音源管理 → 自定义源 → 导入」）
+
+ChangQing：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/changqing/latest.js
+FeiChangDao：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/feichangdao/latest.js
+Fish：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/fish/latest.js
+Flower：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/flower/latest.js
+Grass：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/grass/latest.js
+HelloWorld：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/helloworld/latest.js
+HuanYin：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/huanyin/latest.js
+Huibq：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/huibq/latest.js
+HYW：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/hyw/latest.js
+ikun：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/ikun/latest.js
+JieXiang：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/jiexiang/latest.js
+JuheApi：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/juhe/latest.js
+QDY：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/qdy/latest.js
+QingLiang：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/qingliang/latest.js
+SixYin：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/sixyin/latest.js
+SuYin：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/suyin/latest.js
+XingHai：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/xinghai/latest.js
+XingLan：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/xinglan/latest.js
+YuNingXi：https://gh-proxy.org/https://raw.githubusercontent.com/pdone/lx-music-source/main/yuningxi/latest.js
