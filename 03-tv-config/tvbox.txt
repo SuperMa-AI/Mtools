@@ -1,2 +1,96 @@
-https://github.com/Lightconer/tvbox-ysc-config
-https://github.com/jovian-zhibai/tvbox-sync-config
+# TVBox / 影视仓 订阅接口整理
+# 更新：2026-11-30　源仓库：
+#   https://github.com/Lightconer/tvbox-ysc-config
+#   https://github.com/jovian-zhibai/tvbox-sync-config
+# 说明：两个仓库均由 GitHub Actions 每天自动更新；raw 地址已套 gh-proxy 加速。
+# 用法：把下面的 URL 整条复制进 TVBox/影视仓 App 的「订阅地址」即可。
+# 优先用「多仓订阅」（App 内可切换各源），其次「单仓聚合」（开箱即用）。
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+一、jovian-zhibai / tvbox-sync-config（20 源，推荐）
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+多仓订阅（推荐·各源可切换）：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/%E5%A4%9A%E4%BB%93%E8%AE%A2%E9%98%85.json
+
+单仓聚合（所有源合并·开箱即用）：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json
+
+单仓 · 肥猫：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/feimao.json
+单仓 · 王二小：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/wangerxiao.json
+单仓 · 老刘备：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/laoliubei.json
+单仓 · 小马：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/xiaoma.json
+单仓 · 饭太硬：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fantaiying.json
+单仓 · 小盒子单仓：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/xiaohezi.json
+单仓 · 刺桐娱乐：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/citong.json
+单仓 · 高天流云：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/gao_js.json
+单仓 · 拾光多仓：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/shiguang.json
+单仓 · 挺好多仓：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/tinghao.json
+单仓 · 小盒子多仓：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/xh2_t3.json
+单仓 · ttkx：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/ttkx.json
+单仓 · tmoom xh：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/tmoom_xh.json
+单仓 · 小鱼：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fish.json
+单仓 · jigedos：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/jigedos.json
+单仓 · jundie：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/jundie_yosakoi.json
+单仓 · 极简单仓：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/tvbox443.json
+单仓 · mdxgh：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/mdxgh.json
+单仓 · 何诚茶锈：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/hccx.json
+单仓 · noimank：
+https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/noimank.json
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+二、Lightconer / tvbox-ysc-config（10 源）
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+多仓订阅（推荐·各源可切换）：
+https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/%E5%A4%9A%E4%BB%93%E8%AE%A2%E9%98%85.json
+
+单仓聚合（所有源合并·开箱即用）：
+https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json
+
+单仓 · 肥猫：
+https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json
+单仓 · 老刘备：
+https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json
+单仓 · 小马：
+https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaoma.json
+单仓 · 讴歌：
+https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json
+单仓 · 4K小盒子：
+https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json
+单仓 · 小盒子单仓：
+https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json
+单仓 · 拾光多仓：
+https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/shiguang.json
+单仓 · 挺好分享多仓：
+https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/tinghao.json
+
+注：ysc 仓库的「饭太硬」源当前失效（域名解析失败），故未列入。
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+三、网页版（浏览器查看，不在 App 订阅用）
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+https://tvbox.souljian.cn/
+https://jovian-zhibai.github.io/tvbox-sync-config/
