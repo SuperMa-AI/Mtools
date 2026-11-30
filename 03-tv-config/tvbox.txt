@@ -1,0 +1,2 @@
+https://github.com/Lightconer/tvbox-ysc-config
+https://github.com/jovian-zhibai/tvbox-sync-config
