@@ -1,30 +1,29 @@
 # newip.txt — 汇总池（仅两个来源）
-# 更新时间: 2026-11-29 20:11
+# 更新时间: 2026-11-30 20:38
 # 来源1: https://raw.githubusercontent.com/yuanxiawan/cfipv4db/main/cfip.txt（IP#地区，无端口，统一补 :443）
 # 来源2: https://raw.githubusercontent.com/nyoungo/bestIp/main/best_ips.txt（IP:端口#地区）
 # 去重规则: 按 ip:port 去重，先到先得；备注保留地区码并标注来源
-# 节点构成: 来源1 15 / 来源2 9 / 去重后合计 24
-104.26.4.23:443#SEA-cfipv4db
-104.17.249.74:443#SEA1-cfipv4db
-104.21.29.91:443#SEA2-cfipv4db
-104.19.163.3:443#LAX-cfipv4db
-172.67.132.35:443#LHR-cfipv4db
-104.25.117.191:443#LAX1-cfipv4db
-104.16.80.112:443#LAX2-cfipv4db
-104.27.85.118:443#LAX3-cfipv4db
-104.18.106.139:443#LAX4-cfipv4db
-104.16.190.204:443#LAX5-cfipv4db
-104.20.47.29:443#FRA-cfipv4db
-172.64.159.234:443#SIN-cfipv4db
-104.18.40.249:443#SIN1-cfipv4db
-172.64.148.67:443#SIN2-cfipv4db
-104.17.154.51:443#LAX6-cfipv4db
-23.147.172.131:443#HK-bestIp
-219.76.13.181:443#HK-bestIp
-168.93.198.95:443#MY-bestIp
-45.142.127.210:443#JP-bestIp
-151.241.129.194:443#JP-bestIp
-95.188.72.67:443#RU-bestIp
-193.32.151.40:443#JP-bestIp
-52.193.226.127:443#JP-bestIp
-18.182.63.120:443#JP-bestIp
+# 节点构成: 来源1 14 / 来源2 9 / 去重后合计 23
+104.18.90.50:443#LHR-cfipv4db
+104.21.17.111:443#SEA-cfipv4db
+104.18.17.35:443#LHR1-cfipv4db
+104.21.30.4:443#SEA1-cfipv4db
+104.18.91.63:443#LHR2-cfipv4db
+104.20.22.63:443#HKG-cfipv4db
+162.159.158.249:443#HKG1-cfipv4db
+104.20.60.168:443#LAX1-cfipv4db
+162.159.148.242:443#HKG2-cfipv4db
+172.64.148.245:443#SIN-cfipv4db
+104.20.48.202:443#FRA-cfipv4db
+162.159.155.161:443#FRA1-cfipv4db
+104.21.45.18:443#AMS-cfipv4db
+104.18.42.60:443#SIN1-cfipv4db
+123.111.169.70:2083#KR-bestIp
+123.111.169.70:2087#KR-bestIp
+123.111.169.70:8443#KR-bestIp
+123.111.169.70:443#KR-bestIp
+219.76.13.177:443#HK-bestIp
+219.76.13.166:443#HK-bestIp
+103.244.90.20:8443#HK-bestIp
+91.200.243.254:443#JP-bestIp
+45.192.201.197:443#JP-bestIp
