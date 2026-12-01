@@ -1,6 +1,7 @@
 ! ==============================================================================
 !  AdGuard Home 白名单 · 最终版
-!  2026-11-25  |  68 条规则（全部为放行，无拦截段）
+!  2026-12-01  |  68 条规则（全部为放行，无拦截段）
+!  微信 + 小红书主域改为「只放行 IPv4」(dnstype=A)，对应 AAAA 拦截在 ai_v4list
 !
 !  用途：修复 微信 / 小红书 / 同程旅行 / 拼多多 / iCloud 被 adblockdnslite 误杀
 !
@@ -75,24 +76,26 @@
 ! ##############################################################################
 !  五、app类 小红书拼多多
 !  只放行功能域名，xhscdn.com 的 ads-* 广告域仍被拦 —— 开屏广告靠这个屏蔽
+!  小红书 2026-12-01：改「只放行 IPv4」($dnstype=A)，AAAA 交给 ai_v4list 拦截
+!  原因：图片/视频 CDN 有联通 2408: 段 IPv6，晚高峰连 IPv6 导致图片白屏/加载慢
 ! ##############################################################################
 
-@@||xhslink.com^$important
-@@||sns-img-qc.xhscdn.com^$important
-@@||sns-img-hw.xhscdn.com^$important
-@@||sns-webpic-qc.xhscdn.com^$important
-@@||sns-webpic-hw.xhscdn.com^$important
-@@||sns-avatar-qc.xhscdn.com^$important
-@@||sns-avatar-hw.xhscdn.com^$important
-@@||sns-video-qc.xhscdn.com^$important
-@@||sns-video-hw.xhscdn.com^$important
-@@||fe-video-qc.xhscdn.com^$important
-@@||fe-video-hw.xhscdn.com^$important
-@@||fe-static.xhscdn.com^$important
-@@||picasso-static.xhscdn.com^$important
-@@||picasso-qc.xhscdn.com^$important
-@@||ci.xhscdn.com^$important
-@@||img.xhscdn.com^$important
+@@||xhslink.com^$dnstype=A,important
+@@||sns-img-qc.xhscdn.com^$dnstype=A,important
+@@||sns-img-hw.xhscdn.com^$dnstype=A,important
+@@||sns-webpic-qc.xhscdn.com^$dnstype=A,important
+@@||sns-webpic-hw.xhscdn.com^$dnstype=A,important
+@@||sns-avatar-qc.xhscdn.com^$dnstype=A,important
+@@||sns-avatar-hw.xhscdn.com^$dnstype=A,important
+@@||sns-video-qc.xhscdn.com^$dnstype=A,important
+@@||sns-video-hw.xhscdn.com^$dnstype=A,important
+@@||fe-video-qc.xhscdn.com^$dnstype=A,important
+@@||fe-video-hw.xhscdn.com^$dnstype=A,important
+@@||fe-static.xhscdn.com^$dnstype=A,important
+@@||picasso-static.xhscdn.com^$dnstype=A,important
+@@||picasso-qc.xhscdn.com^$dnstype=A,important
+@@||ci.xhscdn.com^$dnstype=A,important
+@@||img.xhscdn.com^$dnstype=A,important
 @@||images.pinduoduo.com^$important
 @@||th.pinduoduo.com^$important
 @@||ta.pinduoduo.com^$important
@@ -111,7 +114,8 @@
 @@||wechat.com^$important
 @@||wechatpay.com^$important
 @@||wechatpay.cn^$important
-@@||xiaohongshu.com^$important
+! 小红书整域 2026-12-01：改只放行 IPv4，AAAA 交给 ai_v4list 拦截
+@@||xiaohongshu.com^$dnstype=A,important
 
 
 ! ##############################################################################
