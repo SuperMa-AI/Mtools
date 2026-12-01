@@ -49,12 +49,14 @@ domain:meta.ai
 domain:meta.com
 domain:muse.ai
 domain:muse.com
+domain:museai.com
 domain:metaaivm.com
 domain:fbcdn.net
 domain:fbsv.net
 domain:llama.com
-# 说明：api.meta.ai / dev.meta.ai 由 meta.ai 覆盖；
-#       graph.meta.com / ai.meta.com / about.meta.com 由 meta.com 覆盖。
+# 说明：museai.com 为客户端主域（production/voice/preview 等子域，国内直连超时，必须走代理）；
+#       api.muse.ai 由 muse.ai 覆盖；agent/hatch/ecto1.meta.ai 由 meta.ai 覆盖；
+#       auth/accountscenter.meta.com 由 meta.com 覆盖；nest-static.fbcdn.net 由 fbcdn.net 覆盖。
 
 
 # ============ 6. Perplexity / AI 搜索与问答 ============
