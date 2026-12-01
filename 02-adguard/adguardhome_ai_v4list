@@ -22,3 +22,16 @@
 ! ##############################################################################
 
 ||weixin.qq.com^$dnstype=AAAA,important
+
+
+! ##############################################################################
+!  九、小红书关闭 IPv6（2026-12-01）
+!  图片/视频 CDN（sns-img / sns-webpic / sns-video.xhscdn.com）有联通 2408: 段 IPv6，
+!  API 域名 edith.xiaohongshu.com 也有 IPv6。晚高峰连 IPv6 导致图片白屏/加载慢/视频卡。
+!  整域拦截：覆盖全部子域（含未列出的 CDN 节点），比逐个子域更彻底。
+!  配合白名单里小红书各域名改为 $dnstype=A（只放行 IPv4）使用：A 放行、AAAA 拦截。
+! ##############################################################################
+
+||xiaohongshu.com^$dnstype=AAAA,important
+||xhscdn.com^$dnstype=AAAA,important
+||xhslink.com^$dnstype=AAAA,important
