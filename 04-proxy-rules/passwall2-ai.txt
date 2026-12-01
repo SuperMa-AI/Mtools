@@ -1,7 +1,14 @@
+# ============ 国内直连实测标注 2026-12-01 ============
+# 行首带 # 且注明「国内可直连」的域名：实测国内网络可直连（返回任意 HTTP 码），已注释不代理。
+# 未注释的 domain 行：国内直连不通（HTTP 000/超时），保留走代理。
+# 判定标准：curl --noproxy 直连 https://域名/ 返回任意 HTTP 码即算通（403/404 亦算）。
+# 实测结果：172 个活跃域名，可直连 111 个（已注释），不通 61 个（保留）。
+# 如需恢复某域名走代理，删掉行首 "# " 及末尾说明即可。
+
 # ============ 1. OpenAI / ChatGPT / Sora ============
-domain:openai.com
+# domain:openai.com  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:chatgpt.com
-domain:oaistatic.com
+# domain:oaistatic.com  # 国内可直连 HTTP 404 2026-12-01 实测
 domain:oaiusercontent.com
 domain:sora.com
 domain:chatgpt.com.cdn.cloudflare.net
@@ -13,38 +20,38 @@ domain:azurefd.net
 domain:windows.net
 domain:imgix.net
 # App / 网页登录校验、Bot 防御、身份认证（手机端地区校验必需）
-domain:auth0.com
-domain:arkoselabs.com
-domain:hcaptcha.com
-domain:challenges.cloudflare.com
+# domain:auth0.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:arkoselabs.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:hcaptcha.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:challenges.cloudflare.com  # 国内可直连 HTTP 200 2026-12-01 实测
 # 特性开关 / 崩溃与埋点上报（ChatGPT、Claude App 都用）
-domain:statsigapi.net
-domain:featuregates.org
-domain:sentry.io
+# domain:statsigapi.net  # 国内可直连 HTTP 403 2026-12-01 实测
+# domain:featuregates.org  # 国内可直连 HTTP 403 2026-12-01 实测
+# domain:sentry.io  # 国内可直连 HTTP 200 2026-12-01 实测
 
 
 # ============ 2. Anthropic / Claude ============
-domain:anthropic.com
-domain:claude.ai
+# domain:anthropic.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:claude.ai  # 国内可直连 HTTP 200 2026-12-01 实测
 # Claude 附件、Artifacts、文件下载 CDN（容易漏，漏了会出现能聊天但传文件卡住）
-domain:claudeusercontent.com
+# domain:claudeusercontent.com  # 国内可直连 HTTP 200 2026-12-01 实测
 # domain:claude.com 为 Anthropic 新启用的品牌域名，若解析异常可删；默认放开
-domain:claude.com
+# domain:claude.com  # 国内可直连 HTTP 200 2026-12-01 实测
 
 
 # ============ 4. xAI / Grok ============
 domain:x.ai
 domain:grok.com
-domain:xai.com
+# domain:xai.com  # 国内可直连 HTTP 200 2026-12-01 实测
 
 
 # ============ 5. Meta AI / Muse / Llama ============
-domain:meta.ai
-domain:meta.com
+# domain:meta.ai  # 国内可直连 HTTP 403 2026-12-01 实测
+# domain:meta.com  # 国内可直连 HTTP 301 2026-12-01 实测
 domain:muse.ai
 domain:muse.com
 domain:metaaivm.com
-domain:fbcdn.net
+# domain:fbcdn.net  # 国内可直连 HTTP 302 2026-12-01 实测
 domain:fbsv.net
 domain:llama.com
 # 说明：api.meta.ai / dev.meta.ai 由 meta.ai 覆盖；
@@ -56,14 +63,14 @@ domain:perplexity.ai
 domain:pplx.ai
 domain:poe.com
 domain:you.com
-domain:phind.com
+# domain:phind.com  # 国内可直连 HTTP 403 2026-12-01 实测
 domain:kagi.com
-domain:genspark.ai
+# domain:genspark.ai  # 国内可直连 HTTP 403 2026-12-01 实测
 domain:character.ai
-domain:pi.ai
-domain:inflection.ai
+# domain:pi.ai  # 国内可直连 HTTP 403 2026-12-01 实测
+# domain:inflection.ai  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:duckduckgo.com
-domain:exa.ai
+# domain:exa.ai  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:jina.ai
 
 
@@ -71,46 +78,46 @@ domain:jina.ai
 domain:mistral.ai
 domain:cohere.com
 domain:cohere.ai
-domain:ai21.com
-domain:stability.ai
+# domain:ai21.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:stability.ai  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:dreamstudio.ai
 
 
 # ============ 8. 模型 / 推理 / API 平台（开发者） ============
 domain:huggingface.co
-domain:hf.co
-domain:groq.com
-domain:together.ai
-domain:together.xyz
+# domain:hf.co  # 国内可直连 HTTP 307 2026-12-01 实测
+# domain:groq.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:together.ai  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:together.xyz  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:fireworks.ai
-domain:openrouter.ai
-domain:replicate.com
+# domain:openrouter.ai  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:replicate.com  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:deepinfra.com
-domain:anyscale.com
-domain:langchain.com
+# domain:anyscale.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:langchain.com  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:pinecone.io
-domain:tavily.com
-domain:fal.ai
-domain:runpod.io
-domain:modal.com
+# domain:tavily.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:fal.ai  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:runpod.io  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:modal.com  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:cerebras.ai
-domain:sambanova.ai
+# domain:sambanova.ai  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:baseten.co
 
 
 # ============ 9. AI 图像生成 ============
-domain:midjourney.com
+# domain:midjourney.com  # 国内可直连 HTTP 403 2026-12-01 实测
 domain:leonardo.ai
 domain:ideogram.ai
 domain:recraft.ai
-domain:blackforestlabs.ai
-domain:bfl.ai
+# domain:blackforestlabs.ai  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:bfl.ai  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:civitai.com
 domain:krea.ai
-domain:pollinations.ai
-domain:playground.com
+# domain:pollinations.ai  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:playground.com  # 国内可直连 HTTP 403 2026-12-01 实测
 domain:playgroundai.com
-domain:pixpix.com
+# domain:pixpix.com  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:tensor.art
 
 
@@ -118,112 +125,112 @@ domain:tensor.art
 domain:runwayml.com
 domain:pika.art
 domain:lumalabs.ai
-domain:pixverse.ai
+# domain:pixverse.ai  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:heygen.com
-domain:synthesia.io
-domain:haiper.ai
-domain:vidu.com
-domain:vidu.studio
+# domain:synthesia.io  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:haiper.ai  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:vidu.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:vidu.studio  # 国内可直连 HTTP 200 2026-12-01 实测
 
 
 # ============ 11. AI 音频 / 音乐 / 语音 ============
 domain:suno.com
-domain:suno.ai
+# domain:suno.ai  # 国内可直连 HTTP 308 2026-12-01 实测
 domain:udio.com
-domain:elevenlabs.io
-domain:descript.com
-domain:otter.ai
-domain:fireflies.ai
+# domain:elevenlabs.io  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:descript.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:otter.ai  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:fireflies.ai  # 国内可直连 HTTP 200 2026-12-01 实测
 
 
 # ============ 12. AI 编程 / IDE / Agent ============
-domain:cursor.com
+# domain:cursor.com  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:cursor.sh
 domain:windsurf.com
 domain:codeium.com
 domain:githubcopilot.com
-domain:replit.com
-domain:bolt.new
-domain:stackblitz.com
-domain:v0.dev
-domain:v0.app
-domain:lovable.dev
-domain:augmentcode.com
-domain:sourcegraph.com
-domain:tabnine.com
-domain:continue.dev
+# domain:replit.com  # 国内可直连 HTTP 403 2026-12-01 实测
+# domain:bolt.new  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:stackblitz.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:v0.dev  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:v0.app  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:lovable.dev  # 国内可直连 HTTP 403 2026-12-01 实测
+# domain:augmentcode.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:sourcegraph.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:tabnine.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:continue.dev  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:devin.ai
 domain:cognition.ai
-domain:opencode.ai
-domain:opencode.com
+# domain:opencode.ai  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:opencode.com  # 国内可直连 HTTP 200 2026-12-01 实测
 
 
 # ============ 13. AI 办公 / 写作 / 效率 / 研究 ============
-domain:notion.so
-domain:notion.com
-domain:deepl.com
-domain:grammarly.com
-domain:jasper.ai
-domain:copy.ai
+# domain:notion.so  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:notion.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:deepl.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:grammarly.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:jasper.ai  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:copy.ai  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:writesonic.com
-domain:quillbot.com
-domain:wordtune.com
+# domain:quillbot.com  # 国内可直连 HTTP 403 2026-12-01 实测
+# domain:wordtune.com  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:gamma.app
 domain:tome.app
-domain:beautiful.ai
-domain:elicit.com
-domain:consensus.app
+# domain:beautiful.ai  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:elicit.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:consensus.app  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:scite.ai
 
 
 # ============ 14. API 中转 / 聚合 / 自用 ============
-domain:ai.com
+# domain:ai.com  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:aihubmix.com
-domain:tokenharbor.ai
+# domain:tokenharbor.ai  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:chat.b.ai
-domain:workbuddy.ai
-domain:dola.com
+# domain:workbuddy.ai  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:dola.com  # 国内可直连 HTTP 200 2026-12-01 实测
 # console.aihubmix.com 已被 aihubmix.com 覆盖
 
 
 # ============ 14b. AI Agent / 工作流 / 本地客户端 / 会议助手 ============
-domain:manus.im
-domain:dify.ai
-domain:n8n.io
-domain:ollama.com
-domain:lmstudio.ai
-domain:anythingllm.com
-domain:flowiseai.com
-domain:langflow.org
-domain:trae.ai
+# domain:manus.im  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:dify.ai  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:n8n.io  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:ollama.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:lmstudio.ai  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:anythingllm.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:flowiseai.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:langflow.org  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:trae.ai  # 国内可直连 HTTP 200 2026-12-01 实测
 domain:granola.ai
-domain:fathom.video
+# domain:fathom.video  # 国内可直连 HTTP 200 2026-12-01 实测
 
 
 # ============ 14c. 视频/音乐生成补充（国际站） ============
-domain:klingai.com
-domain:minimax.io
-domain:hailuoai.video
-domain:riffusion.com
-domain:mubert.com
+# domain:klingai.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:minimax.io  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:hailuoai.video  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:riffusion.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:mubert.com  # 国内可直连 HTTP 200 2026-12-01 实测
 
 
 # ============ 15. 通用基础设施（App 认证 / 推送 / 遥测 / 订阅） ============
-domain:intercom.io
-domain:intercomcdn.com
-domain:stripe.com
-domain:posthog.com
-domain:segment.com
-domain:segment.io
-domain:amplitude.com
-domain:mixpanel.com
-domain:launchdarkly.com
-domain:datadoghq.com
-domain:onesignal.com
-domain:appsflyer.com
-domain:revenuecat.com
-domain:branch.io
-domain:cloudflareinsights.com
+# domain:intercom.io  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:intercomcdn.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:stripe.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:posthog.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:segment.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:segment.io  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:amplitude.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:mixpanel.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:launchdarkly.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:datadoghq.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:onesignal.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:appsflyer.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:revenuecat.com  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:branch.io  # 国内可直连 HTTP 200 2026-12-01 实测
+# domain:cloudflareinsights.com  # 国内可直连 HTTP 200 2026-12-01 实测
 
 
 # ============ 16. 可选（默认注释掉，需要时去掉行首 #） ============
