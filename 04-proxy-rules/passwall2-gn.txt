@@ -27,7 +27,6 @@ domain:douyucdn.cn
 domain:douyucdn2.cn
 domain:location.services.mozilla.com
 domain:nginxproxymanager.com
-domain:freenom.com
 domain:test-ipv6.com
 domain:95598.cn
 domain:cloudflare-cn.com
