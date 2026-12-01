@@ -2,6 +2,23 @@
 # 1. 核心分流与通用黑名单规则集 (适用于 PassWall 2 / Sing-box)
 # ==========================================
 geosite:gfw
+
+# ==========================================
+# 3. Google & YouTube 全家桶
+# ==========================================
+google.com
+googleapis.com
+gstatic.com
+google-analytics.com
+googletagmanager.com
+googleusercontent.com
+pki.goog
+1e100.net
+a-msedge.net
+youtube.com
+googlevideo.com
+ytimg.com
+
 # ==========================================
 # 4. 社交、通讯与媒体平台 (TG, X, Meta, Discord, Reddit 等)
 # ==========================================

@@ -17,7 +17,6 @@ domain:auth0.com
 domain:arkoselabs.com
 domain:hcaptcha.com
 domain:challenges.cloudflare.com
-domain:recaptcha.net
 # 特性开关 / 崩溃与埋点上报（ChatGPT、Claude App 都用）
 domain:statsigapi.net
 domain:featuregates.org
@@ -31,19 +30,6 @@ domain:claude.ai
 domain:claudeusercontent.com
 # domain:claude.com 为 Anthropic 新启用的品牌域名，若解析异常可删；默认放开
 domain:claude.com
-
-
-# ============ 3. Google AI / Gemini / NotebookLM ============
-# 注意：gemini.google.com、aistudio.google.com(AI Studio)、generativelanguage.googleapis.com、
-#       bard.google.com、makersuite.google.com 已被 A 类 domain:google.com /
-#       domain:googleapis.com 覆盖，这里只补独立顶级域。
-domain:ai.google.dev
-domain:ai.google.com
-domain:deepmind.google.com
-domain:deepmind.com
-domain:labs.google.com
-domain:notebooklm.google.com
-domain:gemini.google.com
 
 
 # ============ 4. xAI / Grok ============
