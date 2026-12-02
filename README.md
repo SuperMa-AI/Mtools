@@ -5,6 +5,7 @@
 ## 01 · 联通优选 IP　`01-ip-list/`
 - `IP_best.txt` — 沈阳联通实测 Cloudflare 优选 IP 主清单，自动更新
 - `联通优选.txt` — 双源汇总的节点池，自动更新
+- `hk优选.txt` — 天诚优选2 HK/JP 汇总池，自动更新
 
 ## 02 · AdGuard 黑白名单　`02-adguard/`
 - `adguardhome_white_adlist.txt` — 放行白名单，解决机票查询白屏等误拦截
@@ -19,7 +20,6 @@
 - `passwall2-gw.txt` — PassWall 2 / Sing-box 核心分流与黑名单规则集，含 Google / YouTube
 - `passwall2-ai.txt` — OpenAI / ChatGPT / Claude 等 AI 域名分流
 - `passwall2-gn.txt` — 国内直连基础包 + DoT / DoH 防环规则
-- `passwall2-google.txt` — Google 与 YouTube 全家桶分流
 
 ## 05 · 电视优化 Skill　`05-tv-skills/`
 - `创维电视去AD-1 SKILL.md` — cleanyourtv：Android TV 去臃肿 + Apple TV 风格桌面
