@@ -1,1 +1,31 @@
-{"name":"README.md","path":"README.md","sha":"76cdf5830f319cc65e74cdd73ef24bdf77ff17c6","size":1648,"url":"https://api.github.com/repos/SuperMa-AI/Mtools/contents/README.md?ref=main","html_url":"https://github.com/SuperMa-AI/Mtools/blob/main/README.md","git_url":"https://api.github.com/repos/SuperMa-AI/Mtools/git/blobs/76cdf5830f319cc65e74cdd73ef24bdf77ff17c6","download_url":"https://raw.githubusercontent.com/SuperMa-AI/Mtools/main/README.md","type":"file","content":"IyDoh6rnlKggTGlzdAoK5pel5bi46YWN572u5paH5Lu25a2Y5pS+5aSE77yM\n5LiN5piv6aG555uu44CC5omA5pyJ5paH5Lu25oyJ55So6YCU5b2S5qGj5Yiw\nIDUg5Liq55uu5b2V44CCCgojIyAwMSDCtyDogZTpgJrkvJjpgIkgSVDjgIBg\nMDEtaXAtbGlzdC9gCi0gYElQX2Jlc3QudHh0YCDigJQg5rKI6Ziz6IGU6YCa\n5a6e5rWLIENsb3VkZmxhcmUg5LyY6YCJIElQIOS4u+a4heWNle+8jOiHquWK\nqOabtOaWsAotIGBuZXdpcC50eHRgIOKAlCDlj4zmupDmsYfmgLvnmoToioLn\ngrnmsaDvvIzoh6rliqjmm7TmlrAKCiMjIDAyIMK3IEFkR3VhcmQg6buR55m9\n5ZCN5Y2V44CAYDAyLWFkZ3VhcmQvYAotIGBhZGd1YXJkaG9tZV93aGl0ZV9h\nZGxpc3QudHh0YCDigJQg5pS+6KGM55m95ZCN5Y2V77yM6Kej5Yaz5py656Wo\n5p+l6K+i55m95bGP562J6K+v5oum5oiqCi0gYGFkZ3VhcmRob21lX2FpX3Y0\nbGlzdGAg4oCUIEFJIOWfn+WQjSBBQUFBIOaLpuaIquinhOWIme+8jOWFs+mX\nrSBJUHY2IOmBv+WFjeafpeivoui2heaXtgoKIyMgMDMgwrcg5b2x6KeGIFRW\nIOmFjee9ruOAgGAwMy10di1jb25maWcvYAotIGB0di5qc29uYCDigJQg5b2x\n6KeG6LWE5rqQ56uZ6YWN572u5rqQ77yMVFZCb3gg57G75a6i5oi356uv5L2/\n55SoCi0gYE9LdmlkZW9NYWMudHh0YCDigJQg5b2x6KeG6LWE5rqQ56uZ57K+\n566A6YWN572u77yMTWFjIOerr+S9v+eUqAoKIyMgMDQgwrcg5Luj55CG5YiG\n5rWB6KeE5YiZ44CAYDA0LXByb3h5LXJ1bGVzL2AKLSBgc2hhZG93cm9ja2V0\nLWZ1bGwuY29uZmAg4oCUIFNoYWRvd3JvY2tldCDlrozmlbTphY3nva7vvIzl\nm73lhoXnm7Tov54gLyDlm73lpJbotbDlrrbluq3mnI3liqHlmagKLSBgcGFz\nc3dhbGwyLWd3LnR4dGAg4oCUIFBhc3NXYWxsIDIgLyBTaW5nLWJveCDmoLjl\nv4PliIbmtYHkuI7pu5HlkI3ljZXop4TliJnpm4bvvIzlkKsgR29vZ2xlIC8g\nWW91VHViZQotIGBwYXNzd2FsbDItYWkudHh0YCDigJQgT3BlbkFJIC8gQ2hh\ndEdQVCAvIENsYXVkZSDnrYkgQUkg5Z+f5ZCN5YiG5rWBCi0gYHBhc3N3YWxs\nMi1nbi50eHRgIOKAlCDlm73lhoXnm7Tov57ln7rnoYDljIUgKyBEb1QgLyBE\nb0gg6Ziy546v6KeE5YiZCi0gYHBhc3N3YWxsMi1nb29nbGUudHh0YCDigJQg\nR29vZ2xlIOS4jiBZb3VUdWJlIOWFqOWutuahtuWIhua1gQoKIyMgMDUgwrcg\n55S16KeG5LyY5YyWIFNraWxs44CAYDA1LXR2LXNraWxscy9gCi0gYOWIm+e7\ntOeUteinhuWOu0FELTEgU0tJTEwubWRgIOKAlCBjbGVhbnlvdXJ0du+8mkFu\nZHJvaWQgVFYg5Y676IeD6IK/ICsgQXBwbGUgVFYg6aOO5qC85qGM6Z2iCi0g\nYOWIm+e7tOeUteinhuWOu0FELTIgU0tJTEwubWRgIOKAlCBjb29jYWEtdHbv\nvJrliJvnu7QgLyDphbflvIAgQ0NPUyDlm73ooYznlLXop4bmt7HluqbosIPm\nlZnmiYvlhowKLSBg5bCP57GzQVNUUDDkvJjljJbmiqXlkYoubWRgIOKAlCDl\nsI/nsbMgTWlUVi1BU1RQMCAoTDU1TTctRUEpIOWOu+iHg+iCvyArIEFlcmlh\nbCDmoYzpnaLmjqXnrqHlrp7mk43orrDlvZUKCi0tLQoK5paw5aKe5paH5Lu2\n5oyJ5LiK6Z2iIDUg57G75pS+6L+b5a+55bqU55uu5b2V77yb6K6i6ZiF57G7\n5paH5Lu26K+35Zu65a6a6Lev5b6E77yM56e75Yqo5Lya5pS55Y+Y5a6i5oi3\n56uv6YeM5bey6YWN572u55qE5Zyw5Z2A44CCCg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperMa-AI/Mtools/contents/README.md?ref=main","git":"https://api.github.com/repos/SuperMa-AI/Mtools/git/blobs/76cdf5830f319cc65e74cdd73ef24bdf77ff17c6","html":"https://github.com/SuperMa-AI/Mtools/blob/main/README.md"}}
+# 自用 List
+
+日常配置文件存放处，不是项目。所有文件按用途归档到 5 个目录。
+
+## 01 · 联通优选 IP　`01-ip-list/`
+- `IP_best.txt` — 沈阳联通实测 Cloudflare 优选 IP 主清单，自动更新
+- `联通优选.txt` — 双源汇总的节点池，自动更新
+
+## 02 · AdGuard 黑白名单　`02-adguard/`
+- `adguardhome_white_adlist.txt` — 放行白名单，解决机票查询白屏等误拦截
+- `adguardhome_ai_v4list` — AI 域名 AAAA 拦截规则，关闭 IPv6 避免查询超时
+
+## 03 · 影视 TV 配置　`03-tv-config/`
+- `tv.json` — 影视资源站配置源，TVBox 类客户端使用
+- `OKvideoMac.txt` — 影视资源站精简配置，Mac 端使用
+
+## 04 · 代理分流规则　`04-proxy-rules/`
+- `shadowrocket-full.conf` — Shadowrocket 完整配置，国内直连 / 国外走家庭服务器
+- `passwall2-gw.txt` — PassWall 2 / Sing-box 核心分流与黑名单规则集，含 Google / YouTube
+- `passwall2-ai.txt` — OpenAI / ChatGPT / Claude 等 AI 域名分流
+- `passwall2-gn.txt` — 国内直连基础包 + DoT / DoH 防环规则
+- `passwall2-google.txt` — Google 与 YouTube 全家桶分流
+
+## 05 · 电视优化 Skill　`05-tv-skills/`
+- `创维电视去AD-1 SKILL.md` — cleanyourtv：Android TV 去臃肿 + Apple TV 风格桌面
+- `创维电视去AD-2 SKILL.md` — coocaa-tv：创维 / 酷开 CCOS 国行电视深度调教手册
+- `小米ASTP0优化报告.md` — 小米 MiTV-ASTP0 (L55M7-EA) 去臃肿 + Aerial 桌面接管实操记录
+
+---
+
+新增文件按上面 5 类放进对应目录；订阅类文件请固定路径，移动会改变客户端里已配置的地址。

@@ -1,1 +1,30 @@
-{"name":"newip.txt","path":"01-ip-list/newip.txt","sha":"4e503405c9cb1eebb68715e3611db7c4aa2abf2a","size":1192,"url":"https://api.github.com/repos/SuperMa-AI/Mtools/contents/01-ip-list/newip.txt?ref=main","html_url":"https://github.com/SuperMa-AI/Mtools/blob/main/01-ip-list/newip.txt","git_url":"https://api.github.com/repos/SuperMa-AI/Mtools/git/blobs/4e503405c9cb1eebb68715e3611db7c4aa2abf2a","download_url":"https://raw.githubusercontent.com/SuperMa-AI/Mtools/main/01-ip-list/newip.txt","type":"file","content":"IyBuZXdpcC50eHQg4oCUIOaxh+aAu+axoO+8iOS7heS4pOS4quadpea6kO+8\niQojIOabtOaWsOaXtumXtDogMjAyNi0xMi0wMiAxMjozMgojIOadpea6kDE6\nIGh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS95dWFueGlhd2Fu\nL2NmaXB2NGRiL21haW4vY2ZpcC50eHTvvIhJUCPlnLDljLrvvIzml6Dnq6/l\nj6PvvIznu5/kuIDooaUgOjQ0M++8iQojIOadpea6kDI6IGh0dHBzOi8vcmF3\nLmdpdGh1YnVzZXJjb250ZW50LmNvbS9ueW91bmdvL2Jlc3RJcC9tYWluL2Jl\nc3RfaXBzLnR4dO+8iElQOuerr+WPoyPlnLDljLrvvIkKIyDljrvph43op4Tl\niJk6IOaMiSBpcDpwb3J0IOWOu+mHje+8jOWFiOWIsOWFiOW+l++8m+Wkh+az\nqOS/neeVmeWcsOWMuueggeW5tuagh+azqOadpea6kAojIOiKgueCueaehOaI\nkDog5p2l5rqQMSAxNSAvIOadpea6kDIgOSAvIOWOu+mHjeWQjuWQiOiuoSAy\nNAoxNzIuNjYuMjE0LjIxODo0NDMjSEtHLWNmaXB2NGRiCjE3Mi42Ni4xMjku\nMTA5OjQ0MyNIS0cxLWNmaXB2NGRiCjEwNC4yMS45Mi4xNTU6NDQzI0hLRzIt\nY2ZpcHY0ZGIKMTcyLjY2LjEzMS4yMjc6NDQzI0hLRzMtY2ZpcHY0ZGIKMTA0\nLjI1LjI0Mi42ODo0NDMjSEtHNC1jZmlwdjRkYgoxMDQuMjYuMTMuOTI6NDQz\nI0hLRzUtY2ZpcHY0ZGIKMTA0LjE4LjI1LjExOjQ0MyNIS0c2LWNmaXB2NGRi\nCjEwNC4xNy4xNDMuMTI3OjQ0MyNTSkMtY2ZpcHY0ZGIKMTA0LjIwLjE3LjE0\nNzo0NDMjSEtHNy1jZmlwdjRkYgoxNjIuMTU5LjEzNy41OTo0NDMjSEtHOC1j\nZmlwdjRkYgoxMDQuMTguNDIuODc6NDQzI1NJTi1jZmlwdjRkYgoxMDQuMTgu\nMzcuMTc3OjQ0MyNTSU4xLWNmaXB2NGRiCjEwNC4xOC4zNC4xOTY6NDQzI1NJ\nTjItY2ZpcHY0ZGIKMTcyLjY0LjE1MC4xMzI6NDQzI1NJTjMtY2ZpcHY0ZGIK\nMTA0LjE4LjQ1Ljk2OjQ0MyNTSU40LWNmaXB2NGRiCjQ1LjE5Mi4yMDEuMTQw\nOjQ0MyNKUC1iZXN0SXAKMTMxLjE0My4yMTQuNDQ6ODQ0MyNKUC1iZXN0SXAK\nMTYwLjE2LjYyLjIyNTo0NDMjSlAtYmVzdElwCjEwNC4xNjguMTQuMjU6NDQz\nI1VTLWJlc3RJcAoxMDQuMTY4LjE0NS45ODo0NDMjVVMtYmVzdElwCjEwNC4x\nNjguODguMTExOjIwOTYjVVMtYmVzdElwCjE3Mi42NC4xNDcuMTA0OjQ0MyNT\nRy1iZXN0SXAKMTYxLjExOC4yMjcuMTM5Ojg0NDMjU0ctYmVzdElwCjEwNC4x\nOC4zOS4zMTo0NDMjU0ctYmVzdElwCg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/SuperMa-AI/Mtools/contents/01-ip-list/newip.txt?ref=main","git":"https://api.github.com/repos/SuperMa-AI/Mtools/git/blobs/4e503405c9cb1eebb68715e3611db7c4aa2abf2a","html":"https://github.com/SuperMa-AI/Mtools/blob/main/01-ip-list/newip.txt"}}
+# 联通优选.txt — 汇总池（仅两个来源）
+# 更新时间: 2026-12-02 12:32
+# 来源1: https://raw.githubusercontent.com/yuanxiawan/cfipv4db/main/cfip.txt（IP#地区，无端口，统一补 :443）
+# 来源2: https://raw.githubusercontent.com/nyoungo/bestIp/main/best_ips.txt（IP:端口#地区）
+# 去重规则: 按 ip:port 去重，先到先得；备注保留地区码并标注来源
+# 节点构成: 来源1 15 / 来源2 9 / 去重后合计 24
+172.66.214.218:443#HKG-cfipv4db
+172.66.129.109:443#HKG1-cfipv4db
+104.21.92.155:443#HKG2-cfipv4db
+172.66.131.227:443#HKG3-cfipv4db
+104.25.242.68:443#HKG4-cfipv4db
+104.26.13.92:443#HKG5-cfipv4db
+104.18.25.11:443#HKG6-cfipv4db
+104.17.143.127:443#SJC-cfipv4db
+104.20.17.147:443#HKG7-cfipv4db
+162.159.137.59:443#HKG8-cfipv4db
+104.18.42.87:443#SIN-cfipv4db
+104.18.37.177:443#SIN1-cfipv4db
+104.18.34.196:443#SIN2-cfipv4db
+172.64.150.132:443#SIN3-cfipv4db
+104.18.45.96:443#SIN4-cfipv4db
+45.192.201.140:443#JP-bestIp
+131.143.214.44:8443#JP-bestIp
+160.16.62.225:443#JP-bestIp
+104.168.14.25:443#US-bestIp
+104.168.145.98:443#US-bestIp
+104.168.88.111:2096#US-bestIp
+172.64.147.104:443#SG-bestIp
+161.118.227.139:8443#SG-bestIp
+104.18.39.31:443#SG-bestIp
