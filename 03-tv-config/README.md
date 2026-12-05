@@ -2,6 +2,8 @@
 
 三个文件，**用途完全不同，互不合并、互不引用**，按客户端类型各选其一。
 
+> **别直连 `tv.soulchild.cn`**：该站是 GitHub Pages + Cloudflare，国内访问极慢且会中途断流。实测 `单仓聚合.json`（252 KB）下载 90 秒只拿到 78 KB 就断开，客户端拿到的是半截 JSON，必然报「解析失败」。本目录的文件都是从该站拉全后转存到本仓库的，走 `gh-proxy.com` 才是稳定入口。
+
 ---
 
 ## 1. `tvbox-all.json` — 网络接口汇总
@@ -26,6 +28,20 @@ https://gh-proxy.com/https://raw.githubusercontent.com/SuperMa-AI/Mtools/main/03
 **注意**：spider 内含 `classes.dex`（无 `.class`），客户端必须支持 dex。老版 TVBox 会报「缓存加载jar失败」，此时换 FongMi 影视仓 或 takagen99/Box 新版，并清**应用数据**（不是清缓存）。642 个 type 3 源依赖 spider，加载失败则只剩 83 个 type 1 源可用。
 
 **维护方式**：本文件不再手工合并多仓，直接同步上面那个单仓聚合地址；源站更新后重新拉一次覆盖即可。
+
+---
+
+## 1b. `tvbox-multi.json` — 多仓订阅
+
+**给谁用**：支持「多仓」的客户端（影视仓 / FongMi 等）
+**内容**：11 个子仓的入口文件（肥猫、饭太硬、王二小、老刘备、小马、讴歌、4K小盒子、小盒子单仓、拾光、挺好分享、刺桐娱乐），子仓地址已走 `gh-proxy.org` 加速
+
+**订阅地址**
+```
+https://gh-proxy.com/https://raw.githubusercontent.com/SuperMa-AI/Mtools/main/03-tv-config/tvbox-multi.json
+```
+
+**注意**：这是「仓库列表」不是「配置」——导入后客户端会先让你选一个仓库，选中才加载具体源。如果你的客户端不认 `{"urls":[...]}` 这种结构，就只用 `tvbox-all.json`。
 
 ---
 
