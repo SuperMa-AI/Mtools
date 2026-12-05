@@ -7,22 +7,25 @@
 ## 1. `tvbox-all.json` — 网络接口汇总
 
 **给谁用**：TVBox / 影视仓 等安卓播放器
-**内容**：601 个源（网络接口汇总版），含 spider、直播源、嗅探规则、广告过滤、DoH
+**内容**：同步 `https://tv.soulchild.cn/output/单仓聚合.json`（11 个公开源自动聚合），含 spider、直播、解析、嗅探规则、广告过滤、DoH
 
 | 项 | 值 |
 |---|---|
-| 源数 | 601（type 3: 530 / type 1: 70 / type 4: 1） |
-| spider | `cttv.vip/ys/jar/ctyl.jar`（dex 格式） |
-| 直播 | 2 个（Kimentanm 120 频道、综合直播） |
-| 规则 | 9 条嗅探 / 3 条广告过滤 / 5 个 DoH |
-| 大小 | 149 KB |
+| 源数 | 727（type 3: 642 / type 1: 83 / type 0: 1 / type 4: 1） |
+| spider | `img2.gelonghui.com/.../3f9b9-....png`（jar 伪装成 png，内含 `classes.dex`，带 md5 校验） |
+| 直播 | 25 个 |
+| 解析 | 94 个（已剔除 5 个 url 为 `Demo`/`Web` 的占位项） |
+| 规则 | 65 条嗅探 / 17 条 proxy / 5 条 hosts / 16 个 DoH / 74 个 flags / 3 条广告过滤 |
+| 大小 | 252 KB |
 
 **订阅地址**
 ```
 https://gh-proxy.com/https://raw.githubusercontent.com/SuperMa-AI/Mtools/main/03-tv-config/tvbox-all.json
 ```
 
-**注意**：spider 是 dex 格式，客户端必须支持 dex。老版 TVBox 会报「缓存加载jar失败」，此时换 FongMi 影视仓 或 takagen99/Box 新版。530 个 type 3 源依赖 spider，加载失败则只有 70 个 type 1 源可用。
+**注意**：spider 内含 `classes.dex`（无 `.class`），客户端必须支持 dex。老版 TVBox 会报「缓存加载jar失败」，此时换 FongMi 影视仓 或 takagen99/Box 新版，并清**应用数据**（不是清缓存）。642 个 type 3 源依赖 spider，加载失败则只剩 83 个 type 1 源可用。
+
+**维护方式**：本文件不再手工合并多仓，直接同步上面那个单仓聚合地址；源站更新后重新拉一次覆盖即可。
 
 ---
 
