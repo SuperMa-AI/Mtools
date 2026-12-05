@@ -1,0 +1,1357 @@
+{
+  "sites": [
+    {
+      "key": "CK_1",
+      "name": "CK",
+      "type": 0,
+      "api": "https://www.ckzy1.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV360_2",
+      "name": "TV-360资源",
+      "type": 0,
+      "api": "https://360zy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV4KAV_3",
+      "name": "TV-4K-AV",
+      "type": 3,
+      "api": "csp_4kav",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/4kav.js"
+    },
+    {
+      "key": "TVAGE_4",
+      "name": "TV-AGE动漫",
+      "type": 3,
+      "api": "csp_age",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://gist.githubusercontent.com/occupy-pluto/e3a7bb98d5027d0f6dfa85fc2ac11a78/raw/6deb0475d295ac867ccb9c7cf3b1fb212a77abd7/agedm.js"
+    },
+    {
+      "key": "TVAnime1_5",
+      "name": "TV-Anime1",
+      "type": 3,
+      "api": "csp_anime1",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/anime1.js"
+    },
+    {
+      "key": "TVCK_6",
+      "name": "TV-CK资源",
+      "type": 0,
+      "api": "https://ckzy.me/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TVCatflix_7",
+      "name": "TV-Catflix",
+      "type": 3,
+      "api": "csp_catflix",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/catflix.js"
+    },
+    {
+      "key": "TVLIBVIO_8",
+      "name": "TV-LIBVIO",
+      "type": 3,
+      "api": "csp_libvio",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/libvio.js"
+    },
+    {
+      "key": "TVNO_9",
+      "name": "TV-NO视频",
+      "type": 3,
+      "api": "csp_novipnoad",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/novipnoad.js"
+    },
+    {
+      "key": "TVU_10",
+      "name": "TV-U酷资源",
+      "type": 0,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TVwujinapi_11",
+      "name": "TV-wujinapi无尽",
+      "type": 0,
+      "api": "https://api.wujinapi.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_12",
+      "name": "TV-ギリギリ动漫",
+      "type": 3,
+      "api": "csp_ai",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ai.js"
+    },
+    {
+      "key": "TV_13",
+      "name": "TV-七色番动漫",
+      "type": 3,
+      "api": "csp_7sefun",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/7sefun.js"
+    },
+    {
+      "key": "TV_14",
+      "name": "TV-丫丫点播",
+      "type": 0,
+      "api": "https://cj.yayazy.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_15",
+      "name": "TV-人人",
+      "type": 3,
+      "api": "csp_rrmj",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/rrmj.js"
+    },
+    {
+      "key": "TV_16",
+      "name": "TV-光速资源",
+      "type": 0,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_17",
+      "name": "TV-农民影视",
+      "type": 3,
+      "api": "csp_wwgz",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/wwgz.js"
+    },
+    {
+      "key": "TV_18",
+      "name": "TV-厂长资源",
+      "type": 3,
+      "api": "csp_czzy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/czzy.js"
+    },
+    {
+      "key": "TV_19",
+      "name": "TV-哔滴影视",
+      "type": 3,
+      "api": "csp_bde4",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/bdys.js"
+    },
+    {
+      "key": "TV_20",
+      "name": "TV-嗷呜动漫",
+      "type": 3,
+      "api": "csp_aowu",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/aowu.js"
+    },
+    {
+      "key": "TV_21",
+      "name": "TV-在线之家",
+      "type": 3,
+      "api": "csp_Zxzj",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/zxzj.js"
+    },
+    {
+      "key": "TV_22",
+      "name": "TV-天涯资源",
+      "type": 0,
+      "api": "https://tyyszy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_23",
+      "name": "TV-小红影视",
+      "type": 3,
+      "api": "csp_xiaohys",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/xiaohys.js"
+    },
+    {
+      "key": "TV_24",
+      "name": "TV-山有木兮",
+      "type": 3,
+      "api": "csp_symx",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/symx.js"
+    },
+    {
+      "key": "TV_25",
+      "name": "TV-影视天堂",
+      "type": 3,
+      "api": "csp_ystt",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ystt.js"
+    },
+    {
+      "key": "TV_26",
+      "name": "TV-无尽资源",
+      "type": 0,
+      "api": "https://api.wujinapi.me/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_27",
+      "name": "TV-无尽资源",
+      "type": 0,
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_28",
+      "name": "TV-星芽短剧",
+      "type": 3,
+      "api": "csp_xingya",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/xingya.js"
+    },
+    {
+      "key": "TV_29",
+      "name": "TV-最大点播",
+      "type": 0,
+      "api": "http://zuidazy.me/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_30",
+      "name": "TV-最大资源",
+      "type": 0,
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_31",
+      "name": "TV-欧乐影院",
+      "type": 3,
+      "api": "csp_Olevod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ole.js"
+    },
+    {
+      "key": "TV_32",
+      "name": "TV-步步高资源",
+      "type": 0,
+      "api": "https://api.yparse.com/api/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_33",
+      "name": "TV-永乐视频",
+      "type": 3,
+      "api": "csp_ylys",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/ylys.js"
+    },
+    {
+      "key": "TV_34",
+      "name": "TV-烧火电影",
+      "type": 3,
+      "api": "csp_saohuo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/saohuo.js"
+    },
+    {
+      "key": "TV_35",
+      "name": "TV-爱壹帆",
+      "type": 3,
+      "api": "csp_iyftv",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/iyftv.js"
+    },
+    {
+      "key": "TV_36",
+      "name": "TV-牛牛点播",
+      "type": 0,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_37",
+      "name": "TV-独播库",
+      "type": 3,
+      "api": "csp_duboku",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/duboku.js"
+    },
+    {
+      "key": "TV_38",
+      "name": "TV-瓜子影视",
+      "type": 3,
+      "api": "csp_guazi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/gzys.js"
+    },
+    {
+      "key": "TV_39",
+      "name": "TV-百度云资源",
+      "type": 0,
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_40",
+      "name": "TV-皮皮虾影视",
+      "type": 3,
+      "api": "csp_ppxys",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/ppxys.js"
+    },
+    {
+      "key": "TV_41",
+      "name": "TV-短剧天堂",
+      "type": 3,
+      "api": "csp_duanjutt",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/duanjutt.js"
+    },
+    {
+      "key": "TV_42",
+      "name": "TV-红牛资源",
+      "type": 0,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_43",
+      "name": "TV-绝对影视",
+      "type": 3,
+      "api": "csp_jdys",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jdys.js"
+    },
+    {
+      "key": "TV_44",
+      "name": "TV-茅台资源",
+      "type": 0,
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_45",
+      "name": "TV-荐片",
+      "type": 3,
+      "api": "csp_jianpian",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jianpian.js"
+    },
+    {
+      "key": "TV_46",
+      "name": "TV-豪华资源",
+      "type": 0,
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_47",
+      "name": "TV-金牌影院",
+      "type": 3,
+      "api": "csp_jpyy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jpyy.js"
+    },
+    {
+      "key": "TV_48",
+      "name": "TV-金鹰点播",
+      "type": 0,
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_49",
+      "name": "TV-金鹰资源",
+      "type": 0,
+      "api": "https://jyzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_50",
+      "name": "TV-閃電资源",
+      "type": 0,
+      "api": "https://sdzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_51",
+      "name": "TV-韩剧看看",
+      "type": 3,
+      "api": "csp_hjkk",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/hjkk.js"
+    },
+    {
+      "key": "TV_52",
+      "name": "TV-魔都动漫",
+      "type": 0,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TV_53",
+      "name": "TV-魔都资源",
+      "type": 0,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "iqiyi_54",
+      "name": "iqiyi资源",
+      "type": 0,
+      "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "src_55",
+      "name": "大地资源网络",
+      "type": 0,
+      "api": "https://dadiapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "src_56",
+      "name": "天涯海角",
+      "type": 0,
+      "api": "https://tyyszyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "NET_57",
+      "name": "无尽NET",
+      "type": 0,
+      "api": "https://api.wujinapi.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "src_58",
+      "name": "极速资源",
+      "type": 0,
+      "api": "https://jszyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "src_59",
+      "name": "玉兔",
+      "type": 0,
+      "api": "https://yutuzy10.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "src_60",
+      "name": "红牛资源",
+      "type": 0,
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "src_61",
+      "name": "虎牙资源",
+      "type": 0,
+      "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "src_62",
+      "name": "金鹰资源采集网",
+      "type": 0,
+      "api": "https://jyzyapi.com/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "new_63",
+      "name": "非凡影视new",
+      "type": 0,
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "src_64",
+      "name": "非凡资源",
+      "type": 0,
+      "api": "http://ffzy5.tv/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "360_65",
+      "name": "🎬360 资源",
+      "type": 0,
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "src_66",
+      "name": "🎬猫眼资源",
+      "type": 0,
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "LiveBiliLive_67",
+      "name": "Live-BiliLive",
+      "type": 3,
+      "api": "csp_bililive",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/bililive.js"
+    },
+    {
+      "key": "LiveLemonLive_68",
+      "name": "Live-LemonLive",
+      "type": 3,
+      "api": "csp_nmlive",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/nmlive.js"
+    },
+    {
+      "key": "LiveYouTube_69",
+      "name": "Live-YouTube",
+      "type": 3,
+      "api": "csp_youtube",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://gist.githubusercontent.com/Yswag/98b86b68755f698e2f601962f76c036a/raw/you.js"
+    },
+    {
+      "key": "Live_70",
+      "name": "Live-斗鱼",
+      "type": 3,
+      "api": "csp_douyu",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/douyu.js"
+    },
+    {
+      "key": "Live_71",
+      "name": "Live-虎牙",
+      "type": 3,
+      "api": "csp_huya",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/huya.js"
+    },
+    {
+      "key": "AV155_72",
+      "name": "AV-155资源",
+      "type": 0,
+      "api": "https://155api.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "AV91Jav_73",
+      "name": "AV-91Jav (无海报)",
+      "type": 3,
+      "api": "csp_91jav",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/91jav.js"
+    },
+    {
+      "key": "AVAVToday_74",
+      "name": "AV-AV Today",
+      "type": 3,
+      "api": "csp_avtoday",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/avtoday.js"
+    },
+    {
+      "key": "AVAVDB_75",
+      "name": "AV-AVDB",
+      "type": 3,
+      "api": "csp_avdb",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/avdb.js"
+    },
+    {
+      "key": "AVEXPORNTOONS_76",
+      "name": "AV-EXPORNTOONS",
+      "type": 3,
+      "api": "csp_EXPORNTOONS",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/EXPORNTOONS.js"
+    },
+    {
+      "key": "AVFMovies_77",
+      "name": "AV-FMovies",
+      "type": 3,
+      "api": "csp_fmovies",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/fmovies.js"
+    },
+    {
+      "key": "AVHanime1_78",
+      "name": "AV-Hanime1",
+      "type": 3,
+      "api": "csp_Hanime1",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/hanime.js"
+    },
+    {
+      "key": "AVHoHoJ_79",
+      "name": "AV-HoHoJ",
+      "type": 3,
+      "api": "csp_hohoj",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/hohoj.js"
+    },
+    {
+      "key": "AVJAVMove_80",
+      "name": "AV-JAVMove",
+      "type": 3,
+      "api": "csp_JavMove",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/javmove.js"
+    },
+    {
+      "key": "AVJAVxx_81",
+      "name": "AV-JAVxx",
+      "type": 3,
+      "api": "csp_javxx",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/javxx.js"
+    },
+    {
+      "key": "AVJKUN_82",
+      "name": "AV-JKUN资源",
+      "type": 0,
+      "api": "https://jkunzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "AVJableTV_83",
+      "name": "AV-JableTV",
+      "type": 3,
+      "api": "csp_jable",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jable.js"
+    },
+    {
+      "key": "AVKBJFan_84",
+      "name": "AV-KBJFan",
+      "type": 3,
+      "api": "csp_kbjfan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/kbjfan.js"
+    },
+    {
+      "key": "AVKanAV_85",
+      "name": "AV-KanAV",
+      "type": 3,
+      "api": "csp_kanav",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/kanav.js"
+    },
+    {
+      "key": "AVKoreaPornMovie_86",
+      "name": "AV-KoreaPornMovie",
+      "type": 3,
+      "api": "csp_KPM",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/KoreaPornMovie.js"
+    },
+    {
+      "key": "AVMissAV_87",
+      "name": "AV-MissAV",
+      "type": 3,
+      "api": "csp_miss",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/missav.js"
+    },
+    {
+      "key": "AVPPPPorn_88",
+      "name": "AV-PPP.Porn",
+      "type": 3,
+      "api": "csp_ppron",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ppp.js"
+    },
+    {
+      "key": "AVPandaTVLive_89",
+      "name": "AV-PandaTV(Live)",
+      "type": 3,
+      "api": "csp_pandatv",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/pandatv.js"
+    },
+    {
+      "key": "AVPornhub_90",
+      "name": "AV-Pornhub",
+      "type": 3,
+      "api": "csp_pornhub",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/pornhub.js"
+    },
+    {
+      "key": "AVSpankBang_91",
+      "name": "AV-SpankBang",
+      "type": 3,
+      "api": "csp_SpankBang",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/SpankBang.js"
+    },
+    {
+      "key": "AVSupJav_92",
+      "name": "AV-SupJav",
+      "type": 3,
+      "api": "csp_SupJav",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/SupJav.js"
+    },
+    {
+      "key": "AVTaiav_93",
+      "name": "AV-Taiav",
+      "type": 3,
+      "api": "csp_Taiav",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/taiav.js"
+    },
+    {
+      "key": "AVTwiVideo_94",
+      "name": "AV-TwiVideo",
+      "type": 3,
+      "api": "csp_twivideo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/twivideo.js"
+    },
+    {
+      "key": "AVxHamster_95",
+      "name": "AV-xHamster",
+      "type": 3,
+      "api": "csp_xhamster",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/xhamster.js"
+    },
+    {
+      "key": "AV_96",
+      "name": "AV-奥斯卡资源",
+      "type": 0,
+      "api": "https://aosikazy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "AV_97",
+      "name": "AV-有爱爱",
+      "type": 3,
+      "api": "csp_uaa",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/uua.js"
+    },
+    {
+      "key": "AV_98",
+      "name": "AV-森林资源",
+      "type": 0,
+      "api": "https://slapibf.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "AV_99",
+      "name": "AV-淫水机资源",
+      "type": 0,
+      "api": "https://www.xrbsp.com/api/json.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "AV_100",
+      "name": "AV-玩偶姐姐",
+      "type": 3,
+      "api": "csp_hkdoll",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/hkdoll.js"
+    },
+    {
+      "key": "AV_101",
+      "name": "AV-白嫖资源",
+      "type": 0,
+      "api": "https://www.kxgav.com/api/json.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "AVLive_102",
+      "name": "AV-秋名山见(Live)",
+      "type": 3,
+      "api": "csp_harunasan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://gist.githubusercontent.com/Yswag/d9f072b75dab5b1b107c523dd148eea3/raw/harunasan.js"
+    },
+    {
+      "key": "AV_103",
+      "name": "AV-美少女资源",
+      "type": 0,
+      "api": "https://www.msnii.com/api/json.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "AV_104",
+      "name": "AV-老色逼资源",
+      "type": 0,
+      "api": "https://apilsbzy1.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "AV_105",
+      "name": "AV-肉视频",
+      "type": 3,
+      "api": "csp_rou",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/rou.js"
+    },
+    {
+      "key": "AV_106",
+      "name": "AV-花都影视",
+      "type": 3,
+      "api": "csp_hdys",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/hdys.js"
+    },
+    {
+      "key": "AV_107",
+      "name": "AV-香奶儿资源",
+      "type": 0,
+      "api": "https://www.gdlsp.com/api/json.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "AV_108",
+      "name": "AV-麻豆社",
+      "type": 3,
+      "api": "csp_madou",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/madou.js"
+    },
+    {
+      "key": "AVAV_109",
+      "name": "AV-黄AV资源",
+      "type": 0,
+      "api": "https://www.pgxdy.com/api/json.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "AV_110",
+      "name": "AV-黄果短剧",
+      "type": 3,
+      "api": "csp_huangguo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/huangguo.js"
+    },
+    {
+      "key": "src_111",
+      "name": "小鸡资源",
+      "type": 0,
+      "api": "https://api.xiaojizy.live/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "src_112",
+      "name": "黄色仓库",
+      "type": 0,
+      "api": "https://hsckzy.vip/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "src_113",
+      "name": "黄色资源啊啊",
+      "type": 0,
+      "api": "https://hsckzy888.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "src_114",
+      "name": "🔞桃花资源",
+      "type": 0,
+      "api": "https://thzy1.me/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "src_115",
+      "name": "🔞滴滴资源",
+      "type": 0,
+      "api": "https://api.ddapi.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "src_116",
+      "name": "🔞黑料资源",
+      "type": 0,
+      "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "PANSeedHub_117",
+      "name": "PAN-SeedHub",
+      "type": 3,
+      "api": "csp_seedhub",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/seedhub.js"
+    },
+    {
+      "key": "PANStar2_118",
+      "name": "PAN-Star2",
+      "type": 3,
+      "api": "csp_star2",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/star2.js"
+    },
+    {
+      "key": "PAN_119",
+      "name": "PAN-云巢",
+      "type": 3,
+      "api": "csp_js/yunchao",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/kingreevice/my_xptv/main/js/yunchao.js"
+    },
+    {
+      "key": "PAN_120",
+      "name": "PAN-云盘吧",
+      "type": 3,
+      "api": "csp_yunpan8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/yunpan8.js"
+    },
+    {
+      "key": "PAN_121",
+      "name": "PAN-云盘资源网",
+      "type": 3,
+      "api": "csp_yunpanres",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/yunpanres.js"
+    },
+    {
+      "key": "PAN_122",
+      "name": "PAN-六趣网盘",
+      "type": 3,
+      "api": "csp_liuqu",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/liuqu.js"
+    },
+    {
+      "key": "PAN_123",
+      "name": "PAN-南风短剧",
+      "type": 3,
+      "api": "csp_nanfdj",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/nanfdj.js"
+    },
+    {
+      "key": "PAN_124",
+      "name": "PAN-多多影音",
+      "type": 3,
+      "api": "csp_yydsys",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/yydsys.js"
+    },
+    {
+      "key": "PAN_125",
+      "name": "PAN-奥秘影视",
+      "type": 3,
+      "api": "csp_aomi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/aomi.js"
+    },
+    {
+      "key": "PAN_126",
+      "name": "PAN-小盘盘",
+      "type": 3,
+      "api": "csp_xpanpan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/xpanpan.js"
+    },
+    {
+      "key": "PANUC_127",
+      "name": "PAN-小米UC",
+      "type": 3,
+      "api": "csp_js/mucpan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/kingreevice/my_xptv/main/js/mucpan.js"
+    },
+    {
+      "key": "PAN_128",
+      "name": "PAN-小虎斑",
+      "type": 3,
+      "api": "csp_huban",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/huban.js"
+    },
+    {
+      "key": "PAN_129",
+      "name": "PAN-木偶",
+      "type": 3,
+      "api": "csp_muou",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/muou.js"
+    },
+    {
+      "key": "PAN_130",
+      "name": "PAN-校长影视",
+      "type": 3,
+      "api": "csp_xzys",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/xzys.js"
+    },
+    {
+      "key": "PAN_131",
+      "name": "PAN-欧歌",
+      "type": 3,
+      "api": "csp_ouge",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ouge.js"
+    },
+    {
+      "key": "PAN_132",
+      "name": "PAN-特下饭",
+      "type": 3,
+      "api": "csp_xiafan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/xiafan.js"
+    },
+    {
+      "key": "PAN_133",
+      "name": "PAN-玩偶哥哥",
+      "type": 3,
+      "api": "csp_wogg",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/wogg.js"
+    },
+    {
+      "key": "PAN_134",
+      "name": "PAN-白嫖分享",
+      "type": 3,
+      "api": "csp_baipiao",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/baipiao.js"
+    },
+    {
+      "key": "PAN_135",
+      "name": "PAN-至臻视觉",
+      "type": 3,
+      "api": "csp_mihdr",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/mihdr.js"
+    },
+    {
+      "key": "PAN_136",
+      "name": "PAN-蜡笔盘",
+      "type": 3,
+      "api": "csp_labi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/labipan.js"
+    },
+    {
+      "key": "PANGYING_137",
+      "name": "PAN-观影GYING",
+      "type": 3,
+      "api": "csp_guanying",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/kingreevice/my_xptv/main/js/GYING_2025_2.js"
+    },
+    {
+      "key": "PANUC_138",
+      "name": "PAN-闪电UC",
+      "type": 3,
+      "api": "csp_shandian",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/shandian.js"
+    },
+    {
+      "key": "PAN_139",
+      "name": "PAN-雷鲸小站",
+      "type": 3,
+      "api": "csp_leijing",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/leijing.js"
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": [
+    "youku",
+    "qq",
+    "iqiyi",
+    "qiyi",
+    "letv",
+    "sohu",
+    "tudou",
+    "pptv",
+    "mgtv",
+    "wasu",
+    "bilibili"
+  ]
+}
