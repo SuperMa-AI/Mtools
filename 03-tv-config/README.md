@@ -1,5 +1,84 @@
 # 03 · 影视 TV 配置
 
-- `OKvideoMac.txt` — 影视资源站精简配置，Mac 端使用
+三个文件，**用途完全不同，互不合并、互不引用**，按客户端类型各选其一。
 
-以后新增的影视配置、备份版本放这里。
+---
+
+## 1. `tvbox-all.json` — 网络接口汇总
+
+**给谁用**：TVBox / 影视仓 等安卓播放器
+**内容**：601 个源（网络接口汇总版），含 spider、直播源、嗅探规则、广告过滤、DoH
+
+| 项 | 值 |
+|---|---|
+| 源数 | 601（type 3: 530 / type 1: 70 / type 4: 1） |
+| spider | `cttv.vip/ys/jar/ctyl.jar`（dex 格式） |
+| 直播 | 2 个（Kimentanm 120 频道、综合直播） |
+| 规则 | 9 条嗅探 / 3 条广告过滤 / 5 个 DoH |
+| 大小 | 149 KB |
+
+**订阅地址**
+```
+https://gh-proxy.com/https://raw.githubusercontent.com/SuperMa-AI/Mtools/main/03-tv-config/tvbox-all.json
+```
+
+**注意**：spider 是 dex 格式，客户端必须支持 dex。老版 TVBox 会报「缓存加载jar失败」，此时换 FongMi 影视仓 或 takagen99/Box 新版。530 个 type 3 源依赖 spider，加载失败则只有 70 个 type 1 源可用。
+
+---
+
+## 2. `tvbox-cms.json` — VOD 资源汇总
+
+**给谁用**：TVBox / 影视仓 等安卓播放器（**保底方案**）
+**内容**：36 个纯苹果 CMS 采集源（`api.php/provide/vod`）
+
+| 项 | 值 |
+|---|---|
+| 源数 | 36，全部 `type: 1` |
+| spider | **无** |
+| 直播 / 规则 | 无 |
+| 大小 | 7.8 KB |
+
+**订阅地址**
+```
+https://gh-proxy.com/https://raw.githubusercontent.com/SuperMa-AI/Mtools/main/03-tv-config/tvbox-cms.json
+```
+
+**注意**：不依赖任何 jar，任何版本的 TVBox 都能跑。源少但稳定，适合作为 `tvbox-all.json` 加载失败时的备选。
+
+**与 all 的区别**：只含 CMS 采集接口，没有 csp 类源、没有 spider，所以不会触发 jar 加载问题。
+
+---
+
+## 3. `KVideo-vod.js` — KVideo 订阅专用
+
+**给谁用**：KVideo（JS 格式源列表）
+**内容**：JS 数组格式的 CMS 源清单（`id` / `name` / `baseUrl` / `group`）
+
+**订阅地址**
+```
+https://gh-proxy.com/https://raw.githubusercontent.com/SuperMa-AI/Mtools/main/03-tv-config/KVideo-vod.js
+```
+
+**注意**：这是 **JS 格式**，不是 JSON 配置，**不能给 TVBox 用**。KVideo 里走「设置 → 订阅管理」导入。
+
+---
+
+## 其它文件
+
+| 文件 | 说明 |
+|---|---|
+| `tvbox.txt` | 早期文本订阅清单（2026-11-30），历史留存 |
+| `music.txt` | 洛雪音乐音源 19 个 |
+| `OKvideoMac.txt` | 影视资源站精简配置，Mac 端使用 |
+
+---
+
+## 选哪个
+
+| 你的客户端 | 用这个 |
+|---|---|
+| TVBox / 影视仓（支持 dex） | `tvbox-all.json` |
+| TVBox 老版本（不认 dex） | `tvbox-cms.json` |
+| KVideo | `KVideo-vod.js` |
+
+> 订阅地址统一走 `gh-proxy.com` 加速。raw.githubusercontent.com 在国内常被墙，直连会超时。
