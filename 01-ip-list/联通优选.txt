@@ -1,30 +1,30 @@
 # 联通优选.txt — 汇总池（仅两个来源）
-# 更新时间: 2026-12-04 07:57
+# 更新时间: 2026-12-05 21:14
 # 来源1: https://raw.githubusercontent.com/yuanxiawan/cfipv4db/main/cfip.txt（IP#地区，无端口，统一补 :443）
 # 来源2: https://raw.githubusercontent.com/nyoungo/bestIp/main/best_ips.txt（IP:端口#地区）
 # 去重规则: 按 ip:port 去重，先到先得；备注保留地区码并标注来源
 # 节点构成: 来源1 15 / 来源2 9 / 去重后合计 24
-104.17.31.209:443#HKG-cfipv4db
-104.18.44.163:443#HKG1-cfipv4db
-104.17.158.32:443#HKG2-cfipv4db
-104.17.109.67:443#HKG3-cfipv4db
-104.18.39.22:443#HKG4-cfipv4db
-104.17.159.112:443#SJC-cfipv4db
-104.17.131.28:443#SJC1-cfipv4db
-104.17.139.146:443#SJC2-cfipv4db
-172.64.79.128:443#SJC3-cfipv4db
-104.17.148.109:443#SJC4-cfipv4db
-104.18.44.11:443#SIN-cfipv4db
-172.64.154.169:443#SIN1-cfipv4db
-172.64.148.214:443#SIN2-cfipv4db
-172.64.146.168:443#SIN3-cfipv4db
-104.18.40.66:443#SIN4-cfipv4db
-45.66.129.216:443#JP-bestIp
-140.235.37.69:443#JP-bestIp
-126.78.133.130:443#JP-bestIp
-159.223.33.4:443#SG-bestIp
-161.118.198.6:8443#SG-bestIp
-152.175.67.17:443#SG-bestIp
-104.17.155.88:443#US-bestIp
-162.159.82.74:443#US-bestIp
-104.17.148.184:443#US-bestIp
+172.66.207.15:443#HKG-cfipv4db
+104.18.17.65:443#LHR-cfipv4db
+104.25.251.185:443#HKG1-cfipv4db
+104.17.181.30:443#HKG2-cfipv4db
+172.67.76.16:443#SEA-cfipv4db
+172.67.197.236:443#HKG3-cfipv4db
+104.18.31.136:443#HKG4-cfipv4db
+104.20.26.3:443#HKG5-cfipv4db
+162.159.160.53:443#FRA-cfipv4db
+104.18.45.234:443#LAX-cfipv4db
+104.18.36.143:443#SIN-cfipv4db
+172.64.147.55:443#SIN1-cfipv4db
+104.18.35.237:443#SIN2-cfipv4db
+104.18.34.39:443#SIN3-cfipv4db
+172.64.159.66:443#SIN4-cfipv4db
+219.76.13.181:443#HK-bestIp
+18.141.208.166:443#SG-bestIp
+45.192.200.133:443#JP-bestIp
+216.23.82.147:8443#JP-bestIp
+45.192.200.133:8443#JP-bestIp
+216.23.87.50:443#JP-bestIp
+64.204.48.68:443#JP-bestIp
+193.32.151.40:443#JP-bestIp
+103.85.25.249:443#JP-bestIp
