@@ -1,5 +1,4 @@
 {
-  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/fongmi/catvodspider/main/jar/custom_spider.jar;md5;f790f8a4b24cd65272a703e7920d127b",
   "wallpaper": "",
   "logo": "",
   "sites": [
@@ -22,36 +21,6 @@
       "filterable": 1
     },
     {
-      "key": "TV4KAV_3",
-      "name": "TV-4K-AV",
-      "type": 3,
-      "api": "csp_4kav",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/4kav.js"
-    },
-    {
-      "key": "TVAGE_4",
-      "name": "TV-AGE动漫",
-      "type": 3,
-      "api": "csp_age",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://gist.githubusercontent.com/occupy-pluto/e3a7bb98d5027d0f6dfa85fc2ac11a78/raw/6deb0475d295ac867ccb9c7cf3b1fb212a77abd7/agedm.js"
-    },
-    {
-      "key": "TVAnime1_5",
-      "name": "TV-Anime1",
-      "type": 3,
-      "api": "csp_anime1",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/anime1.js"
-    },
-    {
       "key": "TVCK_6",
       "name": "TV-CK资源",
       "type": 0,
@@ -59,36 +28,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "TVCatflix_7",
-      "name": "TV-Catflix",
-      "type": 3,
-      "api": "csp_catflix",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/catflix.js"
-    },
-    {
-      "key": "TVLIBVIO_8",
-      "name": "TV-LIBVIO",
-      "type": 3,
-      "api": "csp_libvio",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/libvio.js"
-    },
-    {
-      "key": "TVNO_9",
-      "name": "TV-NO视频",
-      "type": 3,
-      "api": "csp_novipnoad",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/novipnoad.js"
     },
     {
       "key": "TVU_10",
@@ -109,26 +48,6 @@
       "filterable": 1
     },
     {
-      "key": "TV_12",
-      "name": "TV-ギリギリ动漫",
-      "type": 3,
-      "api": "csp_ai",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ai.js"
-    },
-    {
-      "key": "TV_13",
-      "name": "TV-七色番动漫",
-      "type": 3,
-      "api": "csp_7sefun",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/7sefun.js"
-    },
-    {
       "key": "TV_14",
       "name": "TV-丫丫点播",
       "type": 0,
@@ -136,16 +55,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "TV_15",
-      "name": "TV-人人",
-      "type": 3,
-      "api": "csp_rrmj",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/rrmj.js"
     },
     {
       "key": "TV_16",
@@ -157,56 +66,6 @@
       "filterable": 1
     },
     {
-      "key": "TV_17",
-      "name": "TV-农民影视",
-      "type": 3,
-      "api": "csp_wwgz",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/wwgz.js"
-    },
-    {
-      "key": "TV_18",
-      "name": "TV-厂长资源",
-      "type": 3,
-      "api": "csp_czzy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/czzy.js"
-    },
-    {
-      "key": "TV_19",
-      "name": "TV-哔滴影视",
-      "type": 3,
-      "api": "csp_bde4",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/bdys.js"
-    },
-    {
-      "key": "TV_20",
-      "name": "TV-嗷呜动漫",
-      "type": 3,
-      "api": "csp_aowu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/aowu.js"
-    },
-    {
-      "key": "TV_21",
-      "name": "TV-在线之家",
-      "type": 3,
-      "api": "csp_Zxzj",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/zxzj.js"
-    },
-    {
       "key": "TV_22",
       "name": "TV-天涯资源",
       "type": 0,
@@ -214,36 +73,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "TV_23",
-      "name": "TV-小红影视",
-      "type": 3,
-      "api": "csp_xiaohys",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/xiaohys.js"
-    },
-    {
-      "key": "TV_24",
-      "name": "TV-山有木兮",
-      "type": 3,
-      "api": "csp_symx",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/symx.js"
-    },
-    {
-      "key": "TV_25",
-      "name": "TV-影视天堂",
-      "type": 3,
-      "api": "csp_ystt",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ystt.js"
     },
     {
       "key": "TV_26",
@@ -264,16 +93,6 @@
       "filterable": 1
     },
     {
-      "key": "TV_28",
-      "name": "TV-星芽短剧",
-      "type": 3,
-      "api": "csp_xingya",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/xingya.js"
-    },
-    {
       "key": "TV_29",
       "name": "TV-最大点播",
       "type": 0,
@@ -292,16 +111,6 @@
       "filterable": 1
     },
     {
-      "key": "TV_31",
-      "name": "TV-欧乐影院",
-      "type": 3,
-      "api": "csp_Olevod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ole.js"
-    },
-    {
       "key": "TV_32",
       "name": "TV-步步高资源",
       "type": 0,
@@ -309,36 +118,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "TV_33",
-      "name": "TV-永乐视频",
-      "type": 3,
-      "api": "csp_ylys",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/ylys.js"
-    },
-    {
-      "key": "TV_34",
-      "name": "TV-烧火电影",
-      "type": 3,
-      "api": "csp_saohuo",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/saohuo.js"
-    },
-    {
-      "key": "TV_35",
-      "name": "TV-爱壹帆",
-      "type": 3,
-      "api": "csp_iyftv",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/iyftv.js"
     },
     {
       "key": "TV_36",
@@ -350,26 +129,6 @@
       "filterable": 1
     },
     {
-      "key": "TV_37",
-      "name": "TV-独播库",
-      "type": 3,
-      "api": "csp_duboku",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/duboku.js"
-    },
-    {
-      "key": "TV_38",
-      "name": "TV-瓜子影视",
-      "type": 3,
-      "api": "csp_guazi",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/gzys.js"
-    },
-    {
       "key": "TV_39",
       "name": "TV-百度云资源",
       "type": 0,
@@ -377,26 +136,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "TV_40",
-      "name": "TV-皮皮虾影视",
-      "type": 3,
-      "api": "csp_ppxys",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/ppxys.js"
-    },
-    {
-      "key": "TV_41",
-      "name": "TV-短剧天堂",
-      "type": 3,
-      "api": "csp_duanjutt",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/duanjutt.js"
     },
     {
       "key": "TV_42",
@@ -408,16 +147,6 @@
       "filterable": 1
     },
     {
-      "key": "TV_43",
-      "name": "TV-绝对影视",
-      "type": 3,
-      "api": "csp_jdys",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jdys.js"
-    },
-    {
       "key": "TV_44",
       "name": "TV-茅台资源",
       "type": 0,
@@ -427,16 +156,6 @@
       "filterable": 1
     },
     {
-      "key": "TV_45",
-      "name": "TV-荐片",
-      "type": 3,
-      "api": "csp_jianpian",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jianpian.js"
-    },
-    {
       "key": "TV_46",
       "name": "TV-豪华资源",
       "type": 0,
@@ -444,16 +163,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "TV_47",
-      "name": "TV-金牌影院",
-      "type": 3,
-      "api": "csp_jpyy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jpyy.js"
     },
     {
       "key": "TV_48",
@@ -481,16 +190,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "TV_51",
-      "name": "TV-韩剧看看",
-      "type": 3,
-      "api": "csp_hjkk",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/hjkk.js"
     },
     {
       "key": "TV_52",
@@ -626,286 +325,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "LiveBiliLive_67",
-      "name": "Live-BiliLive",
-      "type": 3,
-      "api": "csp_bililive",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/bililive.js"
-    },
-    {
-      "key": "LiveLemonLive_68",
-      "name": "Live-LemonLive",
-      "type": 3,
-      "api": "csp_nmlive",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/nmlive.js"
-    },
-    {
-      "key": "LiveYouTube_69",
-      "name": "Live-YouTube",
-      "type": 3,
-      "api": "csp_youtube",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://gist.githubusercontent.com/Yswag/98b86b68755f698e2f601962f76c036a/raw/you.js"
-    },
-    {
-      "key": "Live_70",
-      "name": "Live-斗鱼",
-      "type": 3,
-      "api": "csp_douyu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/douyu.js"
-    },
-    {
-      "key": "Live_71",
-      "name": "Live-虎牙",
-      "type": 3,
-      "api": "csp_huya",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/huya.js"
-    },
-    {
-      "key": "PANSeedHub_117",
-      "name": "PAN-SeedHub",
-      "type": 3,
-      "api": "csp_seedhub",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/seedhub.js"
-    },
-    {
-      "key": "PANStar2_118",
-      "name": "PAN-Star2",
-      "type": 3,
-      "api": "csp_star2",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/star2.js"
-    },
-    {
-      "key": "PAN_119",
-      "name": "PAN-云巢",
-      "type": 3,
-      "api": "csp_js/yunchao",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/kingreevice/my_xptv/main/js/yunchao.js"
-    },
-    {
-      "key": "PAN_120",
-      "name": "PAN-云盘吧",
-      "type": 3,
-      "api": "csp_yunpan8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/yunpan8.js"
-    },
-    {
-      "key": "PAN_121",
-      "name": "PAN-云盘资源网",
-      "type": 3,
-      "api": "csp_yunpanres",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/yunpanres.js"
-    },
-    {
-      "key": "PAN_122",
-      "name": "PAN-六趣网盘",
-      "type": 3,
-      "api": "csp_liuqu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/liuqu.js"
-    },
-    {
-      "key": "PAN_123",
-      "name": "PAN-南风短剧",
-      "type": 3,
-      "api": "csp_nanfdj",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/nanfdj.js"
-    },
-    {
-      "key": "PAN_124",
-      "name": "PAN-多多影音",
-      "type": 3,
-      "api": "csp_yydsys",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/yydsys.js"
-    },
-    {
-      "key": "PAN_125",
-      "name": "PAN-奥秘影视",
-      "type": 3,
-      "api": "csp_aomi",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/aomi.js"
-    },
-    {
-      "key": "PAN_126",
-      "name": "PAN-小盘盘",
-      "type": 3,
-      "api": "csp_xpanpan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/xpanpan.js"
-    },
-    {
-      "key": "PANUC_127",
-      "name": "PAN-小米UC",
-      "type": 3,
-      "api": "csp_js/mucpan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/kingreevice/my_xptv/main/js/mucpan.js"
-    },
-    {
-      "key": "PAN_128",
-      "name": "PAN-小虎斑",
-      "type": 3,
-      "api": "csp_huban",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/huban.js"
-    },
-    {
-      "key": "PAN_129",
-      "name": "PAN-木偶",
-      "type": 3,
-      "api": "csp_muou",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/muou.js"
-    },
-    {
-      "key": "PAN_130",
-      "name": "PAN-校长影视",
-      "type": 3,
-      "api": "csp_xzys",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/xzys.js"
-    },
-    {
-      "key": "PAN_131",
-      "name": "PAN-欧歌",
-      "type": 3,
-      "api": "csp_ouge",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ouge.js"
-    },
-    {
-      "key": "PAN_132",
-      "name": "PAN-特下饭",
-      "type": 3,
-      "api": "csp_xiafan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/xiafan.js"
-    },
-    {
-      "key": "PAN_133",
-      "name": "PAN-玩偶哥哥",
-      "type": 3,
-      "api": "csp_wogg",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/wogg.js"
-    },
-    {
-      "key": "PAN_134",
-      "name": "PAN-白嫖分享",
-      "type": 3,
-      "api": "csp_baipiao",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/baipiao.js"
-    },
-    {
-      "key": "PAN_135",
-      "name": "PAN-至臻视觉",
-      "type": 3,
-      "api": "csp_mihdr",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/mihdr.js"
-    },
-    {
-      "key": "PAN_136",
-      "name": "PAN-蜡笔盘",
-      "type": 3,
-      "api": "csp_labi",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/labipan.js"
-    },
-    {
-      "key": "PANGYING_137",
-      "name": "PAN-观影GYING",
-      "type": 3,
-      "api": "csp_guanying",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/kingreevice/my_xptv/main/js/GYING_2025_2.js"
-    },
-    {
-      "key": "PANUC_138",
-      "name": "PAN-闪电UC",
-      "type": 3,
-      "api": "csp_shandian",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/shandian.js"
-    },
-    {
-      "key": "PAN_139",
-      "name": "PAN-雷鲸小站",
-      "type": 3,
-      "api": "csp_leijing",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/leijing.js"
     }
   ],
   "lives": [],
