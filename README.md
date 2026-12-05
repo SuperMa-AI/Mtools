@@ -13,7 +13,8 @@
 
 ## 03 · 影视 TV 配置　`03-tv-config/`
 - `tv.json` — 影视资源站配置源，TVBox 类客户端使用
-- `vod.js` — 整理后的影视源配置（TV/Live/AV/PAN 分类），应用配置导入用
+- `vod.js` — KVideo 订阅源配置（52 个 CMS 采集源），设置→订阅管理 导入
+- `vod-tvbox.json` — TVBox / 影视仓配置（139 源，含 87 个 JS 扩展），配置地址导入
 - `OKvideoMac.txt` — 影视资源站精简配置，Mac 端使用
 
 ## 04 · 代理分流规则　`04-proxy-rules/`
