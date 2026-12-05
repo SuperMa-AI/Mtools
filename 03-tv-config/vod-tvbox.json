@@ -1,4 +1,7 @@
 {
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/fongmi/catvodspider/main/jar/custom_spider.jar;md5;f790f8a4b24cd65272a703e7920d127b",
+  "wallpaper": "",
+  "logo": "",
   "sites": [
     {
       "key": "CK_1",
@@ -26,7 +29,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/4kav.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/4kav.js"
     },
     {
       "key": "TVAGE_4",
@@ -36,7 +39,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gist.githubusercontent.com/occupy-pluto/e3a7bb98d5027d0f6dfa85fc2ac11a78/raw/6deb0475d295ac867ccb9c7cf3b1fb212a77abd7/agedm.js"
+      "ext": "https://gh-proxy.com/https://gist.githubusercontent.com/occupy-pluto/e3a7bb98d5027d0f6dfa85fc2ac11a78/raw/6deb0475d295ac867ccb9c7cf3b1fb212a77abd7/agedm.js"
     },
     {
       "key": "TVAnime1_5",
@@ -46,7 +49,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/anime1.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/anime1.js"
     },
     {
       "key": "TVCK_6",
@@ -65,7 +68,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/catflix.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/catflix.js"
     },
     {
       "key": "TVLIBVIO_8",
@@ -75,7 +78,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/libvio.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/libvio.js"
     },
     {
       "key": "TVNO_9",
@@ -85,7 +88,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/novipnoad.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/novipnoad.js"
     },
     {
       "key": "TVU_10",
@@ -113,7 +116,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ai.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ai.js"
     },
     {
       "key": "TV_13",
@@ -123,7 +126,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/7sefun.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/7sefun.js"
     },
     {
       "key": "TV_14",
@@ -142,7 +145,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/rrmj.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/rrmj.js"
     },
     {
       "key": "TV_16",
@@ -161,7 +164,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/wwgz.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/wwgz.js"
     },
     {
       "key": "TV_18",
@@ -171,7 +174,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/czzy.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/czzy.js"
     },
     {
       "key": "TV_19",
@@ -181,7 +184,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/bdys.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/bdys.js"
     },
     {
       "key": "TV_20",
@@ -191,7 +194,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/aowu.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/aowu.js"
     },
     {
       "key": "TV_21",
@@ -201,7 +204,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/zxzj.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/zxzj.js"
     },
     {
       "key": "TV_22",
@@ -220,7 +223,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/xiaohys.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/xiaohys.js"
     },
     {
       "key": "TV_24",
@@ -230,7 +233,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/symx.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/symx.js"
     },
     {
       "key": "TV_25",
@@ -240,7 +243,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ystt.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ystt.js"
     },
     {
       "key": "TV_26",
@@ -268,7 +271,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/xingya.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/xingya.js"
     },
     {
       "key": "TV_29",
@@ -296,7 +299,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ole.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ole.js"
     },
     {
       "key": "TV_32",
@@ -315,7 +318,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/ylys.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/ylys.js"
     },
     {
       "key": "TV_34",
@@ -325,7 +328,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/saohuo.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/saohuo.js"
     },
     {
       "key": "TV_35",
@@ -335,7 +338,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/iyftv.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/iyftv.js"
     },
     {
       "key": "TV_36",
@@ -354,7 +357,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/duboku.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/duboku.js"
     },
     {
       "key": "TV_38",
@@ -364,7 +367,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/gzys.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/gzys.js"
     },
     {
       "key": "TV_39",
@@ -383,7 +386,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/ppxys.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/ppxys.js"
     },
     {
       "key": "TV_41",
@@ -393,7 +396,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/duanjutt.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/duanjutt.js"
     },
     {
       "key": "TV_42",
@@ -412,7 +415,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jdys.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jdys.js"
     },
     {
       "key": "TV_44",
@@ -431,7 +434,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jianpian.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jianpian.js"
     },
     {
       "key": "TV_46",
@@ -450,7 +453,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jpyy.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jpyy.js"
     },
     {
       "key": "TV_48",
@@ -487,7 +490,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/hjkk.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/hjkk.js"
     },
     {
       "key": "TV_52",
@@ -632,7 +635,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/bililive.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/bililive.js"
     },
     {
       "key": "LiveLemonLive_68",
@@ -642,7 +645,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/nmlive.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/nmlive.js"
     },
     {
       "key": "LiveYouTube_69",
@@ -652,7 +655,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gist.githubusercontent.com/Yswag/98b86b68755f698e2f601962f76c036a/raw/you.js"
+      "ext": "https://gh-proxy.com/https://gist.githubusercontent.com/Yswag/98b86b68755f698e2f601962f76c036a/raw/you.js"
     },
     {
       "key": "Live_70",
@@ -662,7 +665,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/douyu.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/douyu.js"
     },
     {
       "key": "Live_71",
@@ -672,441 +675,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/huya.js"
-    },
-    {
-      "key": "AV155_72",
-      "name": "AV-155资源",
-      "type": 0,
-      "api": "https://155api.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "AV91Jav_73",
-      "name": "AV-91Jav (无海报)",
-      "type": 3,
-      "api": "csp_91jav",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/91jav.js"
-    },
-    {
-      "key": "AVAVToday_74",
-      "name": "AV-AV Today",
-      "type": 3,
-      "api": "csp_avtoday",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/avtoday.js"
-    },
-    {
-      "key": "AVAVDB_75",
-      "name": "AV-AVDB",
-      "type": 3,
-      "api": "csp_avdb",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/avdb.js"
-    },
-    {
-      "key": "AVEXPORNTOONS_76",
-      "name": "AV-EXPORNTOONS",
-      "type": 3,
-      "api": "csp_EXPORNTOONS",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/EXPORNTOONS.js"
-    },
-    {
-      "key": "AVFMovies_77",
-      "name": "AV-FMovies",
-      "type": 3,
-      "api": "csp_fmovies",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/fmovies.js"
-    },
-    {
-      "key": "AVHanime1_78",
-      "name": "AV-Hanime1",
-      "type": 3,
-      "api": "csp_Hanime1",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/hanime.js"
-    },
-    {
-      "key": "AVHoHoJ_79",
-      "name": "AV-HoHoJ",
-      "type": 3,
-      "api": "csp_hohoj",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/hohoj.js"
-    },
-    {
-      "key": "AVJAVMove_80",
-      "name": "AV-JAVMove",
-      "type": 3,
-      "api": "csp_JavMove",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/javmove.js"
-    },
-    {
-      "key": "AVJAVxx_81",
-      "name": "AV-JAVxx",
-      "type": 3,
-      "api": "csp_javxx",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/javxx.js"
-    },
-    {
-      "key": "AVJKUN_82",
-      "name": "AV-JKUN资源",
-      "type": 0,
-      "api": "https://jkunzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "AVJableTV_83",
-      "name": "AV-JableTV",
-      "type": 3,
-      "api": "csp_jable",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jable.js"
-    },
-    {
-      "key": "AVKBJFan_84",
-      "name": "AV-KBJFan",
-      "type": 3,
-      "api": "csp_kbjfan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/kbjfan.js"
-    },
-    {
-      "key": "AVKanAV_85",
-      "name": "AV-KanAV",
-      "type": 3,
-      "api": "csp_kanav",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/kanav.js"
-    },
-    {
-      "key": "AVKoreaPornMovie_86",
-      "name": "AV-KoreaPornMovie",
-      "type": 3,
-      "api": "csp_KPM",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/KoreaPornMovie.js"
-    },
-    {
-      "key": "AVMissAV_87",
-      "name": "AV-MissAV",
-      "type": 3,
-      "api": "csp_miss",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/missav.js"
-    },
-    {
-      "key": "AVPPPPorn_88",
-      "name": "AV-PPP.Porn",
-      "type": 3,
-      "api": "csp_ppron",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ppp.js"
-    },
-    {
-      "key": "AVPandaTVLive_89",
-      "name": "AV-PandaTV(Live)",
-      "type": 3,
-      "api": "csp_pandatv",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/pandatv.js"
-    },
-    {
-      "key": "AVPornhub_90",
-      "name": "AV-Pornhub",
-      "type": 3,
-      "api": "csp_pornhub",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/pornhub.js"
-    },
-    {
-      "key": "AVSpankBang_91",
-      "name": "AV-SpankBang",
-      "type": 3,
-      "api": "csp_SpankBang",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/SpankBang.js"
-    },
-    {
-      "key": "AVSupJav_92",
-      "name": "AV-SupJav",
-      "type": 3,
-      "api": "csp_SupJav",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/SupJav.js"
-    },
-    {
-      "key": "AVTaiav_93",
-      "name": "AV-Taiav",
-      "type": 3,
-      "api": "csp_Taiav",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/taiav.js"
-    },
-    {
-      "key": "AVTwiVideo_94",
-      "name": "AV-TwiVideo",
-      "type": 3,
-      "api": "csp_twivideo",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/twivideo.js"
-    },
-    {
-      "key": "AVxHamster_95",
-      "name": "AV-xHamster",
-      "type": 3,
-      "api": "csp_xhamster",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/xhamster.js"
-    },
-    {
-      "key": "AV_96",
-      "name": "AV-奥斯卡资源",
-      "type": 0,
-      "api": "https://aosikazy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "AV_97",
-      "name": "AV-有爱爱",
-      "type": 3,
-      "api": "csp_uaa",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/uua.js"
-    },
-    {
-      "key": "AV_98",
-      "name": "AV-森林资源",
-      "type": 0,
-      "api": "https://slapibf.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "AV_99",
-      "name": "AV-淫水机资源",
-      "type": 0,
-      "api": "https://www.xrbsp.com/api/json.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "AV_100",
-      "name": "AV-玩偶姐姐",
-      "type": 3,
-      "api": "csp_hkdoll",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/hkdoll.js"
-    },
-    {
-      "key": "AV_101",
-      "name": "AV-白嫖资源",
-      "type": 0,
-      "api": "https://www.kxgav.com/api/json.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "AVLive_102",
-      "name": "AV-秋名山见(Live)",
-      "type": 3,
-      "api": "csp_harunasan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gist.githubusercontent.com/Yswag/d9f072b75dab5b1b107c523dd148eea3/raw/harunasan.js"
-    },
-    {
-      "key": "AV_103",
-      "name": "AV-美少女资源",
-      "type": 0,
-      "api": "https://www.msnii.com/api/json.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "AV_104",
-      "name": "AV-老色逼资源",
-      "type": 0,
-      "api": "https://apilsbzy1.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "AV_105",
-      "name": "AV-肉视频",
-      "type": 3,
-      "api": "csp_rou",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/rou.js"
-    },
-    {
-      "key": "AV_106",
-      "name": "AV-花都影视",
-      "type": 3,
-      "api": "csp_hdys",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/hdys.js"
-    },
-    {
-      "key": "AV_107",
-      "name": "AV-香奶儿资源",
-      "type": 0,
-      "api": "https://www.gdlsp.com/api/json.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "AV_108",
-      "name": "AV-麻豆社",
-      "type": 3,
-      "api": "csp_madou",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/madou.js"
-    },
-    {
-      "key": "AVAV_109",
-      "name": "AV-黄AV资源",
-      "type": 0,
-      "api": "https://www.pgxdy.com/api/json.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "AV_110",
-      "name": "AV-黄果短剧",
-      "type": 3,
-      "api": "csp_huangguo",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/huangguo.js"
-    },
-    {
-      "key": "src_111",
-      "name": "小鸡资源",
-      "type": 0,
-      "api": "https://api.xiaojizy.live/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "src_112",
-      "name": "黄色仓库",
-      "type": 0,
-      "api": "https://hsckzy.vip/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "src_113",
-      "name": "黄色资源啊啊",
-      "type": 0,
-      "api": "https://hsckzy888.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "src_114",
-      "name": "🔞桃花资源",
-      "type": 0,
-      "api": "https://thzy1.me/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "src_115",
-      "name": "🔞滴滴资源",
-      "type": 0,
-      "api": "https://api.ddapi.cc/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "src_116",
-      "name": "🔞黑料资源",
-      "type": 0,
-      "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/huya.js"
     },
     {
       "key": "PANSeedHub_117",
@@ -1116,7 +685,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/seedhub.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/seedhub.js"
     },
     {
       "key": "PANStar2_118",
@@ -1126,7 +695,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/star2.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/star2.js"
     },
     {
       "key": "PAN_119",
@@ -1136,7 +705,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/kingreevice/my_xptv/main/js/yunchao.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/kingreevice/my_xptv/main/js/yunchao.js"
     },
     {
       "key": "PAN_120",
@@ -1146,7 +715,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/yunpan8.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/yunpan8.js"
     },
     {
       "key": "PAN_121",
@@ -1156,7 +725,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/yunpanres.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/yunpanres.js"
     },
     {
       "key": "PAN_122",
@@ -1166,7 +735,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/liuqu.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/liuqu.js"
     },
     {
       "key": "PAN_123",
@@ -1176,7 +745,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/nanfdj.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/nanfdj.js"
     },
     {
       "key": "PAN_124",
@@ -1186,7 +755,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/yydsys.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/yydsys.js"
     },
     {
       "key": "PAN_125",
@@ -1196,7 +765,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/aomi.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/aomi.js"
     },
     {
       "key": "PAN_126",
@@ -1206,7 +775,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/xpanpan.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/xpanpan.js"
     },
     {
       "key": "PANUC_127",
@@ -1216,7 +785,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/kingreevice/my_xptv/main/js/mucpan.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/kingreevice/my_xptv/main/js/mucpan.js"
     },
     {
       "key": "PAN_128",
@@ -1226,7 +795,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/huban.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/huban.js"
     },
     {
       "key": "PAN_129",
@@ -1236,7 +805,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/muou.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/muou.js"
     },
     {
       "key": "PAN_130",
@@ -1246,7 +815,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/xzys.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/xzys.js"
     },
     {
       "key": "PAN_131",
@@ -1256,7 +825,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ouge.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/ouge.js"
     },
     {
       "key": "PAN_132",
@@ -1266,7 +835,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/xiafan.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/xiafan.js"
     },
     {
       "key": "PAN_133",
@@ -1276,7 +845,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/wogg.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/wogg.js"
     },
     {
       "key": "PAN_134",
@@ -1286,7 +855,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/baipiao.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/baipiao.js"
     },
     {
       "key": "PAN_135",
@@ -1296,7 +865,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/mihdr.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/mihdr.js"
     },
     {
       "key": "PAN_136",
@@ -1306,7 +875,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/labipan.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/labipan.js"
     },
     {
       "key": "PANGYING_137",
@@ -1316,7 +885,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/kingreevice/my_xptv/main/js/GYING_2025_2.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/kingreevice/my_xptv/main/js/GYING_2025_2.js"
     },
     {
       "key": "PANUC_138",
@@ -1326,7 +895,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/shandian.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/shandian.js"
     },
     {
       "key": "PAN_139",
@@ -1336,7 +905,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/main/js/leijing.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fangkuia/XPTV/main/js/leijing.js"
     }
   ],
   "lives": [],
