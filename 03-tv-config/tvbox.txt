@@ -7,6 +7,25 @@
 # 优先用「多仓订阅」（App 内可切换各源），其次「单仓聚合」（开箱即用）。
 
 
+http://azai1314.top/tv
+http://azai1314.top/阿在
+http://azai1314.top/ 阿在专区 
+道长：http://azai1314.top/jk/道长
+二月红：http://azai1314.top/jk/二月红
+饭太硬：http://azai1314.top/jk/饭太硬
+肥猫：http://azai1314.top/jk/肥猫
+盒子迷：http://azai1314.top/jk/盒子迷
+俊哥：http://azai1314.top/jk/俊哥
+牛二：http://azai1314.top/jk/牛二
+http://www.饭太硬.cc/tv
+http://www.饭太硬.net/tv
+http://fty.xxooo.cf/tv
+http://www.饭太硬.art/tv
+http://fty.888484.xyz/tv
+http://fty.333232.xyz/tv
+肥猫：http://肥猫.net/
+备用1：http://hello.肥猫.net
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 一、jovian-zhibai / tvbox-sync-config（20 源，推荐）
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
