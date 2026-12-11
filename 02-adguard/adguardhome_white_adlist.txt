@@ -1,7 +1,7 @@
 ! ==============================================================================
 !  AdGuard Home 白名单 · 最终版
-!  2026-12-01  |  68 条规则（全部为放行，无拦截段）
-!  微信 + 小红书主域改为「只放行 IPv4」(dnstype=A)，对应 AAAA 拦截在 ai_v4list
+!  2026-12-11  |  68 条规则（全部为放行，无拦截段）
+!  微信全家族 + 小红书全家族改为「只放行 IPv4」(dnstype=A)，对应 AAAA 拦截在 ai_v4list
 !
 !  用途：修复 微信 / 小红书 / 同程旅行 / 拼多多 / iCloud 被 adblockdnslite 误杀
 !
@@ -37,7 +37,7 @@
 @@||apd-pcdnwxnat.teg.tencent-cloud.net^$important
 @@||apd-pcdnwxstat.teg.tencent-cloud.net^$important
 @@||apd-pcdnvodstat.teg.tencent-cloud.net^$important
-@@||wxaintpcos.wxqcloud.qq.com.cn^$important
+@@||wxaintpcos.wxqcloud.qq.com.cn^$dnstype=A,important
 @@||log.wtlogin.qq.com^$important
 @@||log1.wtlogin.qq.com^$important
 
@@ -46,31 +46,33 @@
 !  三、微信资源（家族兜底覆盖不到的部分）
 !  dns.weixin.qq.com.cn 属于 qq.com.cn
 !  wxsnsdy / wxsnsad 属于 tc.qq.com
+!  2026-12-11：有 IPv6 的域名改 $dnstype=A 只放行 IPv4（wxsnsad 无 IPv6，保持原样）
 ! ##############################################################################
 
-@@||dns.weixin.qq.com.cn^$important
-@@||wxsnsdy.tc.qq.com^$important
+@@||dns.weixin.qq.com.cn^$dnstype=A,important
+@@||wxsnsdy.tc.qq.com^$dnstype=A,important
 @@||wxsnsad.tc.qq.com^$important
-@@||wx.qlogo.cn^$important
-@@||thirdwx.qlogo.cn^$important
-@@||mmbiz.qpic.cn^$important
-@@||res.wx.qq.com^$important
+@@||wx.qlogo.cn^$dnstype=A,important
+@@||thirdwx.qlogo.cn^$dnstype=A,important
+@@||mmbiz.qpic.cn^$dnstype=A,important
+@@||res.wx.qq.com^$dnstype=A,important
 
 
 ! ##############################################################################
 !  四、微信内置浏览器（X5/TBS 内核）+ 浏览器设备标识
 !  仅安卓微信依赖；iOS 走系统 WebView，加了也无害
 !  imtt.qq.com 保持整域：X5 内部还会请求哪些子域无法预知
+!  2026-12-11：有 IPv6 的域名改 $dnstype=A 只放行 IPv4（imtt 无 IPv6，保持原样）
 ! ##############################################################################
 
 @@||imtt.qq.com^$important
-@@||log.tbs.qq.com^$important
-@@||browsertdidticket.m.qq.com^$important
-@@||tdid.m.qq.com^$important
-@@||dnet.mb.qq.com^$important
-@@||pms.mb.qq.com^$important
-@@||gatherer.m.qq.com^$important
-@@||snowflake.qq.com^$important
+@@||log.tbs.qq.com^$dnstype=A,important
+@@||browsertdidticket.m.qq.com^$dnstype=A,important
+@@||tdid.m.qq.com^$dnstype=A,important
+@@||dnet.mb.qq.com^$dnstype=A,important
+@@||pms.mb.qq.com^$dnstype=A,important
+@@||gatherer.m.qq.com^$dnstype=A,important
+@@||snowflake.qq.com^$dnstype=A,important
 
 
 ! ##############################################################################
