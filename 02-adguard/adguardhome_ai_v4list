@@ -16,12 +16,41 @@
 
 
 ! ##############################################################################
-!  八、微信关闭 IPv6（2026-11-30）
-!  微信核心域名有 IPv6，晚高峰优先连 IPv6 导致「连接中/收件中」转圈。
-!  带 $important 压过白名单里的 @@||weixin.qq.com^ 整域放行。
+!  八、微信关闭 IPv6（2026-11-30 建立，2026-12-11 补全全家族）
+!  微信有 IPv6 的域名已逐一实测（nslookup AAAA），全部拦截 AAAA，让微信只走 IPv4。
+!  带 $important 压过白名单里的 @@ 放行（白名单对应域名已改为 $dnstype=A 只放行 IPv4）。
+!  无 IPv6 的域名（wxs.qq.com / imtt.qq.com / wechat.com / wechatpay* / wxsnsad 等）不列入。
 ! ##############################################################################
 
+! 核心连接（整域，含 short/long/mp/dns/aedns 等子域）
 ||weixin.qq.com^$dnstype=AAAA,important
+
+! 资源 / 图片 / 头像
+||res.wx.qq.com^$dnstype=AAAA,important
+||wx.qlogo.cn^$dnstype=AAAA,important
+||thirdwx.qlogo.cn^$dnstype=AAAA,important
+||mmbiz.qpic.cn^$dnstype=AAAA,important
+||mmbiz.qlogo.cn^$dnstype=AAAA,important
+
+! 小程序
+||servicewechat.com^$dnstype=AAAA,important
+
+! 接口 / CDN / HTTPDNS
+||wx.qq.com^$dnstype=AAAA,important
+||dns.weixin.qq.com.cn^$dnstype=AAAA,important
+||wxaintpcos.wxqcloud.qq.com.cn^$dnstype=AAAA,important
+
+! 朋友圈视频
+||wxsnsdy.tc.qq.com^$dnstype=AAAA,important
+
+! 设备标识 / X5 内核 / 组件
+||tdid.m.qq.com^$dnstype=AAAA,important
+||browsertdidticket.m.qq.com^$dnstype=AAAA,important
+||dnet.mb.qq.com^$dnstype=AAAA,important
+||pms.mb.qq.com^$dnstype=AAAA,important
+||gatherer.m.qq.com^$dnstype=AAAA,important
+||snowflake.qq.com^$dnstype=AAAA,important
+||log.tbs.qq.com^$dnstype=AAAA,important
 
 
 ! ##############################################################################
