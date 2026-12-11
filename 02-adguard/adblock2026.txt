@@ -1,16 +1,17 @@
 ! ==============================================================================
 !  AdGuard Home 自定义广告拦截列表 · adblock2026
-!  2026-12-11 建立
+!  2026-12-11 建立 / 2026-12-11 填充抖音（字节跳动）广告与统计域名
 !
-!  定位：替代上游 adblockdnslite.txt，只保留「经本机真实日志验证」的广告/统计域名，
-!        做到精准拦截、零误杀，贴合个人使用场景（微信/小红书/拼多多/小米/常用App）。
+!  定位：替代上游 adblockdnslite.txt，只保留「确定的广告/统计」域名，精准拦截、零误杀。
 !
-!  来源：跑一天收集 AdGuard 查询日志 → 对比 adblockdnslite.txt → 筛选确定的广告/统计
-!
-!  状态：待填充（数据收集中，跑满一天后由分析结果填充规则）
+!  抖音/字节部分说明：
+!  - 只收录广告 SDK、统计埋点、监控上报域名；
+!  - 核心功能域名一律不放（aweme.snssdk.com 核心API、ib/ic/is/jsb.snssdk.com 接口、
+!    gecko 配置下发、search.ixigua.com、各类图片视频 CDN、TOS 存储等），避免影响刷视频；
+!  - 数据来源：对比 217heidai/adblockfilters 的 adblockdnslite.txt（20261210215608 版）。
 !
 !  用法（AdGuard Home）：
-!    过滤器 → 添加过滤器 → 添加自定义列表 → 填 raw URL → 保存 → 勾选启用
+!    过滤器 → 添加自定义列表 → 填 raw URL → 保存 → 勾选启用
 !    同时停用 / 删除 adblockdnslite 订阅（本列表替代它）
 ! ==============================================================================
 
@@ -19,18 +20,127 @@
 !  一、广告域名（Ad SDK / 广告投放 / 广告图床）
 ! ##############################################################################
 
-! 占位规则：确保列表可被 AdGuard 导入（跑一天收集数据期间先放这条，明天替换为完整列表）
-! doubleclick.net 是谷歌广告域名，国内基本不触发，对跑一天的数据无影响
+! 通用
 ||doubleclick.net^
+
+! 抖音 · 广告投放
+||ad.toutiao.com^
+||ad.zijieapi.com^
+||adshare.toutiao.com^
+||dsp.toutiao.com^
+||lf3-ad.searchpstatp.com^
+||ads3-normal.zijieapi.com^
+||ads3-normal-hl.zijieapi.com^
+||ads3-normal-lf.zijieapi.com^
+||ads3-normal-lq.zijieapi.com^
+||ads3-normal-xh.zijieapi.com^
+||ads5-normal.zijieapi.com^
+||ads5-normal-hj.zijieapi.com^
+||ads5-normal-hl.zijieapi.com^
+||ads5-normal-jj.zijieapi.com^
+||ads5-normal-lf.zijieapi.com^
+||ads5-normal-lq.zijieapi.com^
+||ads5-normal-xh.zijieapi.com^
+||ads5-normal-zjg.zijieapi.com^
+
+! 抖音 · 穿山甲广告 SDK（pangolin / gromore）
+||pangolin.snssdk.com^
+||api-access.pangolin-sdk-toutiao.com^
+||api-access.pangolin-sdk-toutiao-b.com^
+||api-access.pangolin-sdk-toutiao1.com^
+||api-access.pangolin-sdk-toutiao2.com^
+||api-access.pangolin-sdk-toutiao3.com^
+||api-access.pangolin-sdk-toutiao4.com^
+||gromore.pangolin-sdk-toutiao.com^
+||log-api.pangolin-sdk-toutiao.com^
+||log-api.pangolin-sdk-toutiao-b.com^
+
+! 抖音 · 广告图床
+||p3-ad-sign.byteimg.com^
+||p6-ad-sign.byteimg.com^
+||p9-ad-sign.byteimg.com^
 
 
 ! ##############################################################################
 !  二、统计 / 埋点 / 追踪（Analytics / Tracking / 上报）
 ! ##############################################################################
 
+! 抖音 · 日志埋点（snssdk / zijieapi / amemv / toutiaoapi）
+||log.snssdk.com^
+||log-hl.snssdk.com^
+||log-lf.snssdk.com^
+||log-lq.snssdk.com^
+||applog.snssdk.com^
+||extlog.snssdk.com^
+||xlog.snssdk.com^
+||mon.snssdk.com^
+||pc-mon.snssdk.com^
+||mcs.snssdk.com^
+||mssdk.snssdk.com^
+||bds.snssdk.com^
+||sdfp.snssdk.com^
+||abtest-ch.snssdk.com^
+||log.zijieapi.com^
+||log-klink.zijieapi.com^
+||applog.zijieapi.com^
+||mon.zijieapi.com^
+||pc-mon.zijieapi.com^
+||os-mon.zijieapi.com^
+||mcs.zijieapi.com^
+||mssdk.zijieapi.com^
+||log5-applog-hl.zijieapi.com^
+||log5-applog-lf.zijieapi.com^
+||abtest3-misc-hl.zijieapi.com^
+||abtest3-misc-lf.zijieapi.com^
+||log.amemv.com^
+||logbk.amemv.com^
+||log0-misc-alinc2.amemv.com^
+||log0-misc-hl.amemv.com^
+||log0-misc-lf.amemv.com^
+||log0-misc-lq.amemv.com^
+||log3-misc-lf.amemv.com^
+||log3-misc-lq.amemv.com^
+||log5-misc-hl.amemv.com^
+||log5-misc-lf.amemv.com^
+||log5-misc-lq.amemv.com^
+||rtlog3-applog-hl.amemv.com^
+||rtlog3-applog-lf.amemv.com^
+||rtlog3-applog-lq.amemv.com^
+||log0-normal-hl.toutiaoapi.com^
+||log0-normal-lf.toutiaoapi.com^
+||log0-normal-lq.toutiaoapi.com^
+||log3-normal-hl.toutiaoapi.com^
+||log3-normal-lf.toutiaoapi.com^
+||log3-normal-lq.toutiaoapi.com^
+||rtlog3-applog-hl.toutiaoapi.com^
+||rtlog3-applog-lf.toutiaoapi.com^
+||rtlog3-applog-lq.toutiaoapi.com^
+
+! 抖音 · 巨量引擎统计
+||analytics.oceanengine.com^
 
 
 ! ##############################################################################
 !  三、崩溃上报 / 性能监控（Crash / APM）
 ! ##############################################################################
 
+! 抖音 · 监控上报（mssdk / polaris / apmplus / timon）
+||mssdk.bytedance.com^
+||mssdk-bu.bytedance.com^
+||mssdk.volces.com^
+||apmplus.volces.com^
+||apmplus.ap-southeast-1.volces.com^
+||polaris.zijieapi.com^
+||polaris3-normal-gl2.zijieapi.com^
+||polaris3-normal-hl.zijieapi.com^
+||polaris3-normal-lf.zijieapi.com^
+||polaris3-normal-lq.zijieapi.com^
+||polaris3-normal-xh.zijieapi.com^
+||polaris3-normal-zb.zijieapi.com^
+||polaris5-normal-gl2.zijieapi.com^
+||polaris5-normal-hl.zijieapi.com^
+||polaris5-normal-lf.zijieapi.com^
+||polaris5-normal-lq.zijieapi.com^
+||polaris5-normal-xh.zijieapi.com^
+||polaris5-normal-zb.zijieapi.com^
+||timon.zijieapi.com^
