@@ -12,7 +12,8 @@
 - `adguardhome_ai_v4list` — AI 域名 AAAA 拦截规则，关闭 IPv6 避免查询超时
 
 ## 03 · 影视 TV 配置　`03-tv-config/`
-- `tvbox-all.json` — **网络接口汇总**，601 源 + spider + 直播，TVBox / 影视仓 用
+- `tvbox-all.json` — **网络接口汇总**，727 源（同步单仓聚合）+ spider + 直播，TVBox / 影视仓 用
+- `tvbox-multi.json` — **多仓订阅**，11 个子仓入口（子仓已转存 `multi/`），支持多仓的客户端用
 - `tvbox-cms.json` — **VOD 资源汇总**，36 个纯 CMS 采集源，无 spider，保底方案
 - `KVideo-vod.js` — **KVideo 订阅专用**，JS 格式源列表（不能给 TVBox 用）
 - `music.txt` — 洛雪音乐音源 19 个
