@@ -34,7 +34,21 @@ https://gh-proxy.com/https://raw.githubusercontent.com/SuperMa-AI/Mtools/main/03
 ## 1b. `tvbox-multi.json` — 多仓订阅
 
 **给谁用**：支持「多仓」的客户端（影视仓 / FongMi 等）
-**内容**：11 个子仓的入口文件（肥猫、饭太硬、王二小、老刘备、小马、讴歌、4K小盒子、小盒子单仓、拾光、挺好分享、刺桐娱乐），子仓地址已走 `gh-proxy.org` 加速
+**内容**：11 个子仓的入口文件。每个子配置已转存到本仓库 `multi/<id>.json`，入口指向 `gh-proxy.com` 镜像
+
+| 子仓 | 文件 | 条数 | 数据来源 |
+|---|---|---|---|
+| 肥猫 | `multi/feimao.json` | 40 | 原始源 |
+| 饭太硬 | `multi/fantaiying.json` | 49 | 原始源（JPEG 伪装 base64 已解码） |
+| 王二小 | `multi/wangerxiao.json` | 97 | 原始源（12-19 更新） |
+| 老刘备 | `multi/laoliubei.json` | 234 | 原始源（spider 相对路径已改绝对） |
+| 小马 | `multi/xiaoma.json` | 62 | 原始源 |
+| 讴歌 | `multi/ouge.json` | 12 | 站点 12-08 缓存（原站 403） |
+| 4K小盒子 | `multi/4k.json` | 53 | 原始源（spider 403 未修） |
+| 小盒子单仓 | `multi/xiaohezi.json` | 54 | 原始源 |
+| 拾光多仓 | `multi/shiguang.json` | 54 | 站点 12-08 缓存（原站超时） |
+| 挺好分享多仓 | `multi/tinghao.json` | 32 | 原始源 |
+| 刺桐娱乐 | `multi/citong.json` | 127 | 原始源 |
 
 **订阅地址**
 ```
@@ -42,6 +56,8 @@ https://gh-proxy.com/https://raw.githubusercontent.com/SuperMa-AI/Mtools/main/03
 ```
 
 **注意**：这是「仓库列表」不是「配置」——导入后客户端会先让你选一个仓库，选中才加载具体源。如果你的客户端不认 `{"urls":[...]}` 这种结构，就只用 `tvbox-all.json`。
+
+**维护方式**：上游 `SoulChildTc/tvbox-ysc-config` 自 2026-12-08 起停止自动更新，所以改为按 `tv.soulchild.cn/config/sources.json` 的 11 个源直接抓原始地址。在工作区执行 `python3 build_tvbox_multi.py --push` 即可重新刷新并上传（脚本处理 BOM / 注释 / JPEG 伪装 / 截断括号，spider 相对路径转绝对；原站抓不到时回退到站点 12-08 缓存）。
 
 ---
 
