@@ -36,3 +36,42 @@ domain:myquark.cn
 # 车企及垂直国内服务（geosite:cn 未必完全覆盖）
 domain:li.auto
 domain:lixiang.com
+
+# 微信（2026-12-20 新增：核心/图片头像/小程序/HTTPDNS/朋友圈/设备标识/登录授权）
+domain:weixin.qq.com
+domain:wx.qq.com
+domain:wxs.qq.com
+domain:wechat.com
+domain:wechatpay.com
+domain:wechatpay.cn
+domain:qpic.cn
+domain:qlogo.cn
+domain:res.wx.qq.com
+domain:servicewechat.com
+domain:dns.weixin.qq.com.cn
+domain:wxaintpcos.wxqcloud.qq.com.cn
+domain:wxsnsdy.tc.qq.com
+domain:wxsnsad.tc.qq.com
+domain:imtt.qq.com
+domain:log.tbs.qq.com
+domain:tdid.m.qq.com
+domain:browsertdidticket.m.qq.com
+domain:dnet.mb.qq.com
+domain:pms.mb.qq.com
+domain:gatherer.m.qq.com
+domain:snowflake.qq.com
+domain:log.wtlogin.qq.com
+domain:log1.wtlogin.qq.com
+domain:apd-pcdnwxlogin.teg.tencent-cloud.net
+domain:apd-pcdnwxnat.teg.tencent-cloud.net
+domain:apd-pcdnwxstat.teg.tencent-cloud.net
+domain:apd-pcdnvodstat.teg.tencent-cloud.net
+domain:safebrowsing.urlsec.qq.com
+
+# 小红书（2026-12-20 新增：全家族）
+domain:xiaohongshu.com
+domain:xhscdn.com
+domain:xhslink.com
+domain:xhs.cn
+domain:xiaohongshu.net
+domain:xhscdn.cn
