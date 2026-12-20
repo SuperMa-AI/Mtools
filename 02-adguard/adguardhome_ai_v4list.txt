@@ -61,3 +61,14 @@
 ||xhs.cn^$dnstype=AAAA,important
 ||xiaohongshu.net^$dnstype=AAAA,important
 ||xhscdn.cn^$dnstype=AAAA,important
+
+! ##############################################################################
+!  十、拼多多关闭 IPv6（2026-12-20 全家族，禁用 v6 只保留 v4）
+! ##############################################################################
+
+||pinduoduo.com^$dnstype=AAAA,important
+||pinduoduo.net^$dnstype=AAAA,important
+||yangkeduo.com^$dnstype=AAAA,important
+||yangkeduo.net^$dnstype=AAAA,important
+||pddpic.com^$dnstype=AAAA,important
+||pddcdn.com^$dnstype=AAAA,important
