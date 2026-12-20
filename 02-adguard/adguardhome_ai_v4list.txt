@@ -16,35 +16,48 @@
 
 
 ! ##############################################################################
-!  八、微信关闭 IPv6（2026-12-14 暂时屏蔽）
-!  需要恢复时，去掉下面每条规则前面的 "! " 即可
+!  八、微信关闭 IPv6（2026-12-20 全家族，禁用 v6 只保留 v4）
+!  带 $important 压过白名单里的 @@ 放行（白名单对应域名已改为 $dnstype=A 只放行 IPv4）
 ! ##############################################################################
 
-! ||weixin.qq.com^$dnstype=AAAA,important
-! ||res.wx.qq.com^$dnstype=AAAA,important
-! ||wx.qlogo.cn^$dnstype=AAAA,important
-! ||thirdwx.qlogo.cn^$dnstype=AAAA,important
-! ||mmbiz.qpic.cn^$dnstype=AAAA,important
-! ||mmbiz.qlogo.cn^$dnstype=AAAA,important
-! ||servicewechat.com^$dnstype=AAAA,important
-! ||wx.qq.com^$dnstype=AAAA,important
-! ||dns.weixin.qq.com.cn^$dnstype=AAAA,important
-! ||wxaintpcos.wxqcloud.qq.com.cn^$dnstype=AAAA,important
-! ||wxsnsdy.tc.qq.com^$dnstype=AAAA,important
-! ||tdid.m.qq.com^$dnstype=AAAA,important
-! ||browsertdidticket.m.qq.com^$dnstype=AAAA,important
-! ||dnet.mb.qq.com^$dnstype=AAAA,important
-! ||pms.mb.qq.com^$dnstype=AAAA,important
-! ||gatherer.m.qq.com^$dnstype=AAAA,important
-! ||snowflake.qq.com^$dnstype=AAAA,important
-! ||log.tbs.qq.com^$dnstype=AAAA,important
+||weixin.qq.com^$dnstype=AAAA,important
+||wx.qq.com^$dnstype=AAAA,important
+||wxs.qq.com^$dnstype=AAAA,important
+||wechat.com^$dnstype=AAAA,important
+||wechatpay.com^$dnstype=AAAA,important
+||wechatpay.cn^$dnstype=AAAA,important
+||qpic.cn^$dnstype=AAAA,important
+||qlogo.cn^$dnstype=AAAA,important
+||res.wx.qq.com^$dnstype=AAAA,important
+||servicewechat.com^$dnstype=AAAA,important
+||dns.weixin.qq.com.cn^$dnstype=AAAA,important
+||wxaintpcos.wxqcloud.qq.com.cn^$dnstype=AAAA,important
+||wxsnsdy.tc.qq.com^$dnstype=AAAA,important
+||wxsnsad.tc.qq.com^$dnstype=AAAA,important
+||imtt.qq.com^$dnstype=AAAA,important
+||log.tbs.qq.com^$dnstype=AAAA,important
+||tdid.m.qq.com^$dnstype=AAAA,important
+||browsertdidticket.m.qq.com^$dnstype=AAAA,important
+||dnet.mb.qq.com^$dnstype=AAAA,important
+||pms.mb.qq.com^$dnstype=AAAA,important
+||gatherer.m.qq.com^$dnstype=AAAA,important
+||snowflake.qq.com^$dnstype=AAAA,important
+||log.wtlogin.qq.com^$dnstype=AAAA,important
+||log1.wtlogin.qq.com^$dnstype=AAAA,important
+||apd-pcdnwxlogin.teg.tencent-cloud.net^$dnstype=AAAA,important
+||apd-pcdnwxnat.teg.tencent-cloud.net^$dnstype=AAAA,important
+||apd-pcdnwxstat.teg.tencent-cloud.net^$dnstype=AAAA,important
+||apd-pcdnvodstat.teg.tencent-cloud.net^$dnstype=AAAA,important
+||safebrowsing.urlsec.qq.com^$dnstype=AAAA,important
 
 
 ! ##############################################################################
-!  九、小红书关闭 IPv6（2026-12-14 暂时屏蔽）
-!  需要恢复时，去掉下面每条规则前面的 "! " 即可
+!  九、小红书关闭 IPv6（2026-12-20 全家族，禁用 v6 只保留 v4）
 ! ##############################################################################
 
-! ||xiaohongshu.com^$dnstype=AAAA,important
-! ||xhscdn.com^$dnstype=AAAA,important
-! ||xhslink.com^$dnstype=AAAA,important
+||xiaohongshu.com^$dnstype=AAAA,important
+||xhscdn.com^$dnstype=AAAA,important
+||xhslink.com^$dnstype=AAAA,important
+||xhs.cn^$dnstype=AAAA,important
+||xiaohongshu.net^$dnstype=AAAA,important
+||xhscdn.cn^$dnstype=AAAA,important
