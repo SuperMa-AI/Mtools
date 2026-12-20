@@ -75,3 +75,11 @@ domain:xhslink.com
 domain:xhs.cn
 domain:xiaohongshu.net
 domain:xhscdn.cn
+
+# 拼多多（2026-12-20 新增：全家族）
+domain:pinduoduo.com
+domain:pinduoduo.net
+domain:yangkeduo.com
+domain:yangkeduo.net
+domain:pddpic.com
+domain:pddcdn.com
