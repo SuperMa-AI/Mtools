@@ -1,6 +1,7 @@
 ! ==============================================================================
 !  AdGuard Home 白名单 · 最终版
 !  2026-12-11  |  68 条规则（全部为放行，无拦截段）
+!  2027-01-01  |  13 条微信相关整域放行统一改为 $dnstype=A,important，避免覆盖 ai_v4list 的 AAAA 拦截
 !  微信全家族 + 小红书全家族改为「只放行 IPv4」(dnstype=A)，对应 AAAA 拦截在 ai_v4list
 !
 !  用途：修复 微信 / 小红书 / 同程旅行 / 拼多多 / iCloud 被 adblockdnslite 误杀
@@ -33,13 +34,13 @@
 !  二、微信登录 / 授权（各 App 跳微信确认页白屏）
 ! ##############################################################################
 
-@@||apd-pcdnwxlogin.teg.tencent-cloud.net^$important
-@@||apd-pcdnwxnat.teg.tencent-cloud.net^$important
-@@||apd-pcdnwxstat.teg.tencent-cloud.net^$important
-@@||apd-pcdnvodstat.teg.tencent-cloud.net^$important
+@@||apd-pcdnwxlogin.teg.tencent-cloud.net^$dnstype=A,important
+@@||apd-pcdnwxnat.teg.tencent-cloud.net^$dnstype=A,important
+@@||apd-pcdnwxstat.teg.tencent-cloud.net^$dnstype=A,important
+@@||apd-pcdnvodstat.teg.tencent-cloud.net^$dnstype=A,important
 @@||wxaintpcos.wxqcloud.qq.com.cn^$dnstype=A,important
-@@||log.wtlogin.qq.com^$important
-@@||log1.wtlogin.qq.com^$important
+@@||log.wtlogin.qq.com^$dnstype=A,important
+@@||log1.wtlogin.qq.com^$dnstype=A,important
 
 
 ! ##############################################################################
@@ -51,7 +52,7 @@
 
 @@||dns.weixin.qq.com.cn^$dnstype=A,important
 @@||wxsnsdy.tc.qq.com^$dnstype=A,important
-@@||wxsnsad.tc.qq.com^$important
+@@||wxsnsad.tc.qq.com^$dnstype=A,important
 @@||wx.qlogo.cn^$dnstype=A,important
 @@||thirdwx.qlogo.cn^$dnstype=A,important
 @@||mmbiz.qpic.cn^$dnstype=A,important
@@ -65,7 +66,7 @@
 !  2026-12-11：有 IPv6 的域名改 $dnstype=A 只放行 IPv4（imtt 无 IPv6，保持原样）
 ! ##############################################################################
 
-@@||imtt.qq.com^$important
+@@||imtt.qq.com^$dnstype=A,important
 @@||log.tbs.qq.com^$dnstype=A,important
 @@||browsertdidticket.m.qq.com^$dnstype=A,important
 @@||tdid.m.qq.com^$dnstype=A,important
@@ -112,10 +113,10 @@
 ! 这样 AAAA 不再被这里放行，让 ai_v4list 的 ||weixin.qq.com^$dnstype=AAAA,important 生效。
 ! 同时保住 dns./aedns.weixin.qq.com 等 HTTPDNS 的 IPv4 不被上游误拦（微信转圈元凶）。
 @@||weixin.qq.com^$dnstype=A,important
-@@||wxs.qq.com^$important
-@@||wechat.com^$important
-@@||wechatpay.com^$important
-@@||wechatpay.cn^$important
+@@||wxs.qq.com^$dnstype=A,important
+@@||wechat.com^$dnstype=A,important
+@@||wechatpay.com^$dnstype=A,important
+@@||wechatpay.cn^$dnstype=A,important
 ! 小红书整域 2026-12-01：改只放行 IPv4，AAAA 交给 ai_v4list 拦截
 @@||xiaohongshu.com^$dnstype=A,important
 
@@ -129,7 +130,7 @@
 @@||cu-cn-north00002.gala.convection.cn^$important
 
 ! 微信/QQ 链接安全检测：拦截会导致微信内打开链接慢/白屏
-@@||safebrowsing.urlsec.qq.com^$important
+@@||safebrowsing.urlsec.qq.com^$dnstype=A,important
 
 ! 小米设备 / 云服务 / 推送（手机+平板跨设备场景）
 @@||api.device.xiaomi.net^$important
