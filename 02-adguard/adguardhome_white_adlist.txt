@@ -1,7 +1,7 @@
 ! ==============================================================================
 !  AdGuard Home 白名单 · 最终版
 !  2026-12-11  |  68 条规则（全部为放行，无拦截段）
-!  2027-01-01  |  13 条微信相关整域放行统一改为 $dnstype=A,important，避免覆盖 ai_v4list 的 AAAA 拦截
+!  2027-01-01  |  13 条微信相关 + 3 条拼多多放行统一改为 $dnstype=A,important，避免覆盖 ai_v4list 的 AAAA 拦截
 !  微信全家族 + 小红书全家族改为「只放行 IPv4」(dnstype=A)，对应 AAAA 拦截在 ai_v4list
 !
 !  用途：修复 微信 / 小红书 / 同程旅行 / 拼多多 / iCloud 被 adblockdnslite 误杀
@@ -99,9 +99,9 @@
 @@||picasso-qc.xhscdn.com^$dnstype=A,important
 @@||ci.xhscdn.com^$dnstype=A,important
 @@||img.xhscdn.com^$dnstype=A,important
-@@||images.pinduoduo.com^$important
-@@||th.pinduoduo.com^$important
-@@||ta.pinduoduo.com^$important
+@@||images.pinduoduo.com^$dnstype=A,important
+@@||th.pinduoduo.com^$dnstype=A,important
+@@||ta.pinduoduo.com^$dnstype=A,important
 
 
 ! ##############################################################################
