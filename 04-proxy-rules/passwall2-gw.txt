@@ -110,3 +110,4 @@ binance.com
 crypto.com
 appstorrent.ru
 cloudflare.com
+hoody.com
