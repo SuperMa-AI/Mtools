@@ -95,3 +95,4 @@ domain:yangkeduo.com
 domain:yangkeduo.net
 domain:pddpic.com
 domain:pddcdn.com
+domain:pddugc.com
