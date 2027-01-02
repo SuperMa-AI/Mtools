@@ -37,21 +37,31 @@ domain:myquark.cn
 domain:li.auto
 domain:lixiang.com
 
-# 微信（2026-12-20 新增：核心/图片头像/小程序/HTTPDNS/朋友圈/设备标识/登录授权）
+# 微信 · 核心
 domain:weixin.qq.com
 domain:wx.qq.com
 domain:wxs.qq.com
 domain:wechat.com
 domain:wechatpay.com
 domain:wechatpay.cn
+
+# 微信 · 图片 / 头像 / 资源（qpic/qlogo 整域覆盖所有子域）
 domain:qpic.cn
 domain:qlogo.cn
 domain:res.wx.qq.com
+
+# 微信 · 小程序
 domain:servicewechat.com
+
+# 微信 · HTTPDNS / CDN
 domain:dns.weixin.qq.com.cn
 domain:wxaintpcos.wxqcloud.qq.com.cn
+
+# 微信 · 朋友圈视频
 domain:wxsnsdy.tc.qq.com
 domain:wxsnsad.tc.qq.com
+
+# 微信 · X5 内核 / 设备标识 / 组件
 domain:imtt.qq.com
 domain:log.tbs.qq.com
 domain:tdid.m.qq.com
@@ -60,6 +70,8 @@ domain:dnet.mb.qq.com
 domain:pms.mb.qq.com
 domain:gatherer.m.qq.com
 domain:snowflake.qq.com
+
+# 微信 · 登录 / 授权 / 安全检测
 domain:log.wtlogin.qq.com
 domain:log1.wtlogin.qq.com
 domain:apd-pcdnwxlogin.teg.tencent-cloud.net
@@ -68,7 +80,7 @@ domain:apd-pcdnwxstat.teg.tencent-cloud.net
 domain:apd-pcdnvodstat.teg.tencent-cloud.net
 domain:safebrowsing.urlsec.qq.com
 
-# 小红书（2026-12-20 新增：全家族）
+# 小红书 · 全家族
 domain:xiaohongshu.com
 domain:xhscdn.com
 domain:xhslink.com
