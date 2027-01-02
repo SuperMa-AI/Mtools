@@ -72,3 +72,4 @@
 ||yangkeduo.net^$dnstype=AAAA,important
 ||pddpic.com^$dnstype=AAAA,important
 ||pddcdn.com^$dnstype=AAAA,important
+||pddugc.com^$dnstype=AAAA,important
